@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="sisDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="TabCourses">
+          <Key>
+            <PropertyRef Name="courseID" />
+          </Key>
+          <Property Name="courseID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="courseCode" Type="nvarchar" MaxLength="20" Nullable="false" />
+          <Property Name="courseName" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="courseCredit" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="TabReg">
+          <Key>
+            <PropertyRef Name="regID" />
+          </Key>
+          <Property Name="regID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="stuID" Type="int" Nullable="false" />
+          <Property Name="courseID" Type="int" Nullable="false" />
+          <Property Name="regDate" Type="date" />
+        </EntityType>
+        <EntityType Name="TabStu">
+          <Key>
+            <PropertyRef Name="stuID" />
+          </Key>
+          <Property Name="stuID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="stuName" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="stuSurname" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="stuEmail" Type="nvarchar" MaxLength="100" Nullable="false" />
+        </EntityType>
+        <Association Name="FK__TabReg__courseID__5165187F">
+          <End Role="TabCourses" Type="Self.TabCourses" Multiplicity="1" />
+          <End Role="TabReg" Type="Self.TabReg" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TabCourses">
+              <PropertyRef Name="courseID" />
+            </Principal>
+            <Dependent Role="TabReg">
+              <PropertyRef Name="courseID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TabReg__stuID__5070F446">
+          <End Role="TabStu" Type="Self.TabStu" Multiplicity="1" />
+          <End Role="TabReg" Type="Self.TabReg" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TabStu">
+              <PropertyRef Name="stuID" />
+            </Principal>
+            <Dependent Role="TabReg">
+              <PropertyRef Name="stuID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="sisDBModelStoreContainer">
+          <EntitySet Name="TabCourses" EntityType="Self.TabCourses" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TabReg" EntityType="Self.TabReg" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TabStu" EntityType="Self.TabStu" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__TabReg__courseID__5165187F" Association="Self.FK__TabReg__courseID__5165187F">
+            <End Role="TabCourses" EntitySet="TabCourses" />
+            <End Role="TabReg" EntitySet="TabReg" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TabReg__stuID__5070F446" Association="Self.FK__TabReg__stuID__5070F446">
+            <End Role="TabStu" EntitySet="TabStu" />
+            <End Role="TabReg" EntitySet="TabReg" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="sisDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="TabCourses">
+          <Key>
+            <PropertyRef Name="courseID" />
+          </Key>
+          <Property Name="courseID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="courseCode" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="courseName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="courseCredit" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="TabReg" Relationship="Self.FK__TabReg__courseID__5165187F" FromRole="TabCourses" ToRole="TabReg" />
+        </EntityType>
+        <EntityType Name="TabReg">
+          <Key>
+            <PropertyRef Name="regID" />
+          </Key>
+          <Property Name="regID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="stuID" Type="Int32" Nullable="false" />
+          <Property Name="courseID" Type="Int32" Nullable="false" />
+          <Property Name="regDate" Type="DateTime" Precision="0" />
+          <NavigationProperty Name="TabCourses" Relationship="Self.FK__TabReg__courseID__5165187F" FromRole="TabReg" ToRole="TabCourses" />
+          <NavigationProperty Name="TabStu" Relationship="Self.FK__TabReg__stuID__5070F446" FromRole="TabReg" ToRole="TabStu" />
+        </EntityType>
+        <EntityType Name="TabStu">
+          <Key>
+            <PropertyRef Name="stuID" />
+          </Key>
+          <Property Name="stuID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="stuName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="stuSurname" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="stuEmail" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="TabReg" Relationship="Self.FK__TabReg__stuID__5070F446" FromRole="TabStu" ToRole="TabReg" />
+        </EntityType>
+        <Association Name="FK__TabReg__courseID__5165187F">
+          <End Role="TabCourses" Type="Self.TabCourses" Multiplicity="1" />
+          <End Role="TabReg" Type="Self.TabReg" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TabCourses">
+              <PropertyRef Name="courseID" />
+            </Principal>
+            <Dependent Role="TabReg">
+              <PropertyRef Name="courseID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__TabReg__stuID__5070F446">
+          <End Role="TabStu" Type="Self.TabStu" Multiplicity="1" />
+          <End Role="TabReg" Type="Self.TabReg" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TabStu">
+              <PropertyRef Name="stuID" />
+            </Principal>
+            <Dependent Role="TabReg">
+              <PropertyRef Name="stuID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="sisDBEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="TabCourses" EntityType="Self.TabCourses" />
+          <EntitySet Name="TabReg" EntityType="Self.TabReg" />
+          <EntitySet Name="TabStu" EntityType="Self.TabStu" />
+          <AssociationSet Name="FK__TabReg__courseID__5165187F" Association="Self.FK__TabReg__courseID__5165187F">
+            <End Role="TabCourses" EntitySet="TabCourses" />
+            <End Role="TabReg" EntitySet="TabReg" />
+          </AssociationSet>
+          <AssociationSet Name="FK__TabReg__stuID__5070F446" Association="Self.FK__TabReg__stuID__5070F446">
+            <End Role="TabStu" EntitySet="TabStu" />
+            <End Role="TabReg" EntitySet="TabReg" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="sisDBModelStoreContainer" CdmEntityContainer="sisDBEntities">
+          <EntitySetMapping Name="TabCourses">
+            <EntityTypeMapping TypeName="sisDBModel.TabCourses">
+              <MappingFragment StoreEntitySet="TabCourses">
+                <ScalarProperty Name="courseID" ColumnName="courseID" />
+                <ScalarProperty Name="courseCode" ColumnName="courseCode" />
+                <ScalarProperty Name="courseName" ColumnName="courseName" />
+                <ScalarProperty Name="courseCredit" ColumnName="courseCredit" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TabReg">
+            <EntityTypeMapping TypeName="sisDBModel.TabReg">
+              <MappingFragment StoreEntitySet="TabReg">
+                <ScalarProperty Name="regID" ColumnName="regID" />
+                <ScalarProperty Name="stuID" ColumnName="stuID" />
+                <ScalarProperty Name="courseID" ColumnName="courseID" />
+                <ScalarProperty Name="regDate" ColumnName="regDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TabStu">
+            <EntityTypeMapping TypeName="sisDBModel.TabStu">
+              <MappingFragment StoreEntitySet="TabStu">
+                <ScalarProperty Name="stuID" ColumnName="stuID" />
+                <ScalarProperty Name="stuName" ColumnName="stuName" />
+                <ScalarProperty Name="stuSurname" ColumnName="stuSurname" />
+                <ScalarProperty Name="stuEmail" ColumnName="stuEmail" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>
