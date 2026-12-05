@@ -30,6 +30,15 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle28 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle29 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle30 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle31 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle32 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle33 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle34 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle35 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle36 = new System.Windows.Forms.DataGridViewCellStyle();
             this.materialTabControl1 = new MaterialSkin.Controls.MaterialTabControl();
             this.tabMainPage = new System.Windows.Forms.TabPage();
             this.tabStu = new System.Windows.Forms.TabPage();
@@ -51,17 +60,31 @@
             this.dgvCourse = new System.Windows.Forms.DataGridView();
             this.txtCourseCode = new MaterialSkin.Controls.MaterialTextBox();
             this.tabReg = new System.Windows.Forms.TabPage();
+            this.dtpRegDate = new System.Windows.Forms.DateTimePicker();
+            this.cmbCourse = new MaterialSkin.Controls.MaterialComboBox();
+            this.cmbStu = new MaterialSkin.Controls.MaterialComboBox();
             this.materialLabel3 = new MaterialSkin.Controls.MaterialLabel();
-            this.txtRegDate = new MaterialSkin.Controls.MaterialTextBox();
-            this.txtCourseID = new MaterialSkin.Controls.MaterialTextBox();
             this.btnRegUPDATE = new MaterialSkin.Controls.MaterialButton();
             this.btnRegDELETE = new MaterialSkin.Controls.MaterialButton();
             this.btnRegADD = new MaterialSkin.Controls.MaterialButton();
             this.dgvReg = new System.Windows.Forms.DataGridView();
-            this.txtStuID = new MaterialSkin.Controls.MaterialTextBox();
             this.Settings = new System.Windows.Forms.TabPage();
+            this.btnTurkish = new MaterialSkin.Controls.MaterialButton();
+            this.btnEnglish = new MaterialSkin.Controls.MaterialButton();
             this.imageSIS = new System.Windows.Forms.ImageList(this.components);
             this.ımageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.tabPrint = new System.Windows.Forms.TabPage();
+            this.lstStu = new System.Windows.Forms.ListBox();
+            this.lstCourses = new System.Windows.Forms.ListBox();
+            this.btnPrintStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnExcelStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnPDFStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnWordStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnWordCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnPDFCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnExcelCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnPrintCourse = new MaterialSkin.Controls.MaterialButton();
+            this.printDialog1 = new System.Windows.Forms.PrintDialog();
             this.materialTabControl1.SuspendLayout();
             this.tabStu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStu)).BeginInit();
@@ -69,6 +92,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvCourse)).BeginInit();
             this.tabReg.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvReg)).BeginInit();
+            this.Settings.SuspendLayout();
+            this.tabPrint.SuspendLayout();
             this.SuspendLayout();
             // 
             // materialTabControl1
@@ -77,27 +102,20 @@
             this.materialTabControl1.Controls.Add(this.tabStu);
             this.materialTabControl1.Controls.Add(this.tabCourse);
             this.materialTabControl1.Controls.Add(this.tabReg);
+            this.materialTabControl1.Controls.Add(this.tabPrint);
             this.materialTabControl1.Controls.Add(this.Settings);
             this.materialTabControl1.Depth = 0;
-            this.materialTabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
+            resources.ApplyResources(this.materialTabControl1, "materialTabControl1");
             this.materialTabControl1.ImageList = this.imageSIS;
-            this.materialTabControl1.Location = new System.Drawing.Point(3, 64);
             this.materialTabControl1.MouseState = MaterialSkin.MouseState.HOVER;
             this.materialTabControl1.Multiline = true;
             this.materialTabControl1.Name = "materialTabControl1";
             this.materialTabControl1.SelectedIndex = 0;
-            this.materialTabControl1.Size = new System.Drawing.Size(789, 449);
-            this.materialTabControl1.TabIndex = 0;
             // 
             // tabMainPage
             // 
-            this.tabMainPage.ImageKey = "icons8-home-48.png";
-            this.tabMainPage.Location = new System.Drawing.Point(4, 25);
+            resources.ApplyResources(this.tabMainPage, "tabMainPage");
             this.tabMainPage.Name = "tabMainPage";
-            this.tabMainPage.Padding = new System.Windows.Forms.Padding(3);
-            this.tabMainPage.Size = new System.Drawing.Size(781, 420);
-            this.tabMainPage.TabIndex = 0;
-            this.tabMainPage.Text = "Main Page";
             this.tabMainPage.UseVisualStyleBackColor = true;
             // 
             // tabStu
@@ -110,43 +128,26 @@
             this.tabStu.Controls.Add(this.btnAddStu);
             this.tabStu.Controls.Add(this.dgvStu);
             this.tabStu.Controls.Add(this.txtStuName);
-            this.tabStu.ImageKey = "icons8-people-48.png";
-            this.tabStu.Location = new System.Drawing.Point(4, 25);
+            resources.ApplyResources(this.tabStu, "tabStu");
             this.tabStu.Name = "tabStu";
-            this.tabStu.Padding = new System.Windows.Forms.Padding(3);
-            this.tabStu.Size = new System.Drawing.Size(781, 420);
-            this.tabStu.TabIndex = 1;
-            this.tabStu.Text = "Students";
             this.tabStu.UseVisualStyleBackColor = true;
             // 
             // materialLabel1
             // 
-            this.materialLabel1.AutoSize = true;
+            resources.ApplyResources(this.materialLabel1, "materialLabel1");
             this.materialLabel1.Depth = 0;
-            this.materialLabel1.Font = new System.Drawing.Font("Roboto", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.materialLabel1.Location = new System.Drawing.Point(6, 21);
             this.materialLabel1.MouseState = MaterialSkin.MouseState.HOVER;
             this.materialLabel1.Name = "materialLabel1";
-            this.materialLabel1.Size = new System.Drawing.Size(154, 19);
-            this.materialLabel1.TabIndex = 7;
-            this.materialLabel1.Text = "Student Management";
             // 
             // txtStuEmail
             // 
             this.txtStuEmail.AnimateReadOnly = false;
             this.txtStuEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtStuEmail.Depth = 0;
-            this.txtStuEmail.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtStuEmail.Hint = "Student E-mail";
+            resources.ApplyResources(this.txtStuEmail, "txtStuEmail");
             this.txtStuEmail.LeadingIcon = null;
-            this.txtStuEmail.Location = new System.Drawing.Point(6, 208);
-            this.txtStuEmail.MaxLength = 50;
             this.txtStuEmail.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtStuEmail.Multiline = false;
             this.txtStuEmail.Name = "txtStuEmail";
-            this.txtStuEmail.Size = new System.Drawing.Size(234, 50);
-            this.txtStuEmail.TabIndex = 6;
-            this.txtStuEmail.Text = "";
             this.txtStuEmail.TrailingIcon = null;
             // 
             // txtStuSurname
@@ -154,37 +155,23 @@
             this.txtStuSurname.AnimateReadOnly = false;
             this.txtStuSurname.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtStuSurname.Depth = 0;
-            this.txtStuSurname.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtStuSurname.Hint = "Student Surname";
+            resources.ApplyResources(this.txtStuSurname, "txtStuSurname");
             this.txtStuSurname.LeadingIcon = null;
-            this.txtStuSurname.Location = new System.Drawing.Point(6, 133);
-            this.txtStuSurname.MaxLength = 50;
             this.txtStuSurname.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtStuSurname.Multiline = false;
             this.txtStuSurname.Name = "txtStuSurname";
-            this.txtStuSurname.Size = new System.Drawing.Size(234, 50);
-            this.txtStuSurname.TabIndex = 5;
-            this.txtStuSurname.Text = "";
             this.txtStuSurname.TrailingIcon = null;
             // 
             // btnUpdateStu
             // 
-            this.btnUpdateStu.AutoSize = false;
-            this.btnUpdateStu.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnUpdateStu, "btnUpdateStu");
             this.btnUpdateStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnUpdateStu.Depth = 0;
             this.btnUpdateStu.DrawShadows = false;
-            this.btnUpdateStu.Font = new System.Drawing.Font("Microsoft YaHei UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnUpdateStu.HighEmphasis = true;
             this.btnUpdateStu.Icon = null;
-            this.btnUpdateStu.Location = new System.Drawing.Point(277, 208);
-            this.btnUpdateStu.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnUpdateStu.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnUpdateStu.Name = "btnUpdateStu";
             this.btnUpdateStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnUpdateStu.Size = new System.Drawing.Size(130, 50);
-            this.btnUpdateStu.TabIndex = 4;
-            this.btnUpdateStu.Text = "UPDATE";
             this.btnUpdateStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnUpdateStu.UseAccentColor = false;
             this.btnUpdateStu.UseVisualStyleBackColor = true;
@@ -192,20 +179,14 @@
             // 
             // btnDeleteStu
             // 
-            this.btnDeleteStu.AutoSize = false;
-            this.btnDeleteStu.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnDeleteStu, "btnDeleteStu");
             this.btnDeleteStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnDeleteStu.Depth = 0;
             this.btnDeleteStu.HighEmphasis = true;
             this.btnDeleteStu.Icon = null;
-            this.btnDeleteStu.Location = new System.Drawing.Point(277, 133);
-            this.btnDeleteStu.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnDeleteStu.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnDeleteStu.Name = "btnDeleteStu";
             this.btnDeleteStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnDeleteStu.Size = new System.Drawing.Size(130, 50);
-            this.btnDeleteStu.TabIndex = 3;
-            this.btnDeleteStu.Text = "DELETE";
             this.btnDeleteStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnDeleteStu.UseAccentColor = false;
             this.btnDeleteStu.UseVisualStyleBackColor = true;
@@ -213,20 +194,14 @@
             // 
             // btnAddStu
             // 
-            this.btnAddStu.AutoSize = false;
-            this.btnAddStu.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnAddStu, "btnAddStu");
             this.btnAddStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnAddStu.Depth = 0;
             this.btnAddStu.HighEmphasis = true;
             this.btnAddStu.Icon = null;
-            this.btnAddStu.Location = new System.Drawing.Point(277, 57);
-            this.btnAddStu.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnAddStu.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnAddStu.Name = "btnAddStu";
             this.btnAddStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnAddStu.Size = new System.Drawing.Size(130, 50);
-            this.btnAddStu.TabIndex = 2;
-            this.btnAddStu.Text = "ADD";
             this.btnAddStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnAddStu.UseAccentColor = false;
             this.btnAddStu.UseVisualStyleBackColor = true;
@@ -235,30 +210,45 @@
             // dgvStu
             // 
             this.dgvStu.BackgroundColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle28.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle28.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle28.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle28.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle28.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle28.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle28.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvStu.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle28;
             this.dgvStu.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvStu.Location = new System.Drawing.Point(3, 271);
+            dataGridViewCellStyle29.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle29.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle29.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle29.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle29.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle29.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle29.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvStu.DefaultCellStyle = dataGridViewCellStyle29;
+            resources.ApplyResources(this.dgvStu, "dgvStu");
             this.dgvStu.Name = "dgvStu";
-            this.dgvStu.RowHeadersWidth = 51;
+            dataGridViewCellStyle30.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle30.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle30.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle30.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle30.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle30.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle30.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvStu.RowHeadersDefaultCellStyle = dataGridViewCellStyle30;
             this.dgvStu.RowTemplate.Height = 24;
-            this.dgvStu.Size = new System.Drawing.Size(700, 153);
-            this.dgvStu.TabIndex = 1;
+            this.dgvStu.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvStu_CellContentClick);
             // 
             // txtStuName
             // 
             this.txtStuName.AnimateReadOnly = false;
             this.txtStuName.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtStuName.Depth = 0;
-            this.txtStuName.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtStuName.Hint = "Student Name";
+            resources.ApplyResources(this.txtStuName, "txtStuName");
             this.txtStuName.LeadingIcon = null;
-            this.txtStuName.Location = new System.Drawing.Point(6, 57);
-            this.txtStuName.MaxLength = 50;
             this.txtStuName.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtStuName.Multiline = false;
             this.txtStuName.Name = "txtStuName";
-            this.txtStuName.Size = new System.Drawing.Size(234, 50);
-            this.txtStuName.TabIndex = 0;
-            this.txtStuName.Text = "";
             this.txtStuName.TrailingIcon = null;
             // 
             // tabCourse
@@ -271,42 +261,26 @@
             this.tabCourse.Controls.Add(this.btnCourseADD);
             this.tabCourse.Controls.Add(this.dgvCourse);
             this.tabCourse.Controls.Add(this.txtCourseCode);
-            this.tabCourse.ImageKey = "icons8-book-48.png";
-            this.tabCourse.Location = new System.Drawing.Point(4, 25);
+            resources.ApplyResources(this.tabCourse, "tabCourse");
             this.tabCourse.Name = "tabCourse";
-            this.tabCourse.Size = new System.Drawing.Size(781, 420);
-            this.tabCourse.TabIndex = 2;
-            this.tabCourse.Text = "Courses";
             this.tabCourse.UseVisualStyleBackColor = true;
             // 
             // materialLabel2
             // 
-            this.materialLabel2.AutoSize = true;
+            resources.ApplyResources(this.materialLabel2, "materialLabel2");
             this.materialLabel2.Depth = 0;
-            this.materialLabel2.Font = new System.Drawing.Font("Roboto", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.materialLabel2.Location = new System.Drawing.Point(6, 21);
             this.materialLabel2.MouseState = MaterialSkin.MouseState.HOVER;
             this.materialLabel2.Name = "materialLabel2";
-            this.materialLabel2.Size = new System.Drawing.Size(148, 19);
-            this.materialLabel2.TabIndex = 15;
-            this.materialLabel2.Text = "Course Management";
             // 
             // txtCourseCredit
             // 
             this.txtCourseCredit.AnimateReadOnly = false;
             this.txtCourseCredit.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtCourseCredit.Depth = 0;
-            this.txtCourseCredit.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtCourseCredit.Hint = "Course Credit";
+            resources.ApplyResources(this.txtCourseCredit, "txtCourseCredit");
             this.txtCourseCredit.LeadingIcon = null;
-            this.txtCourseCredit.Location = new System.Drawing.Point(6, 208);
-            this.txtCourseCredit.MaxLength = 50;
             this.txtCourseCredit.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtCourseCredit.Multiline = false;
             this.txtCourseCredit.Name = "txtCourseCredit";
-            this.txtCourseCredit.Size = new System.Drawing.Size(234, 50);
-            this.txtCourseCredit.TabIndex = 14;
-            this.txtCourseCredit.Text = "";
             this.txtCourseCredit.TrailingIcon = null;
             // 
             // txtCourseName
@@ -314,37 +288,23 @@
             this.txtCourseName.AnimateReadOnly = false;
             this.txtCourseName.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtCourseName.Depth = 0;
-            this.txtCourseName.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtCourseName.Hint = "Course Name";
+            resources.ApplyResources(this.txtCourseName, "txtCourseName");
             this.txtCourseName.LeadingIcon = null;
-            this.txtCourseName.Location = new System.Drawing.Point(6, 133);
-            this.txtCourseName.MaxLength = 50;
             this.txtCourseName.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtCourseName.Multiline = false;
             this.txtCourseName.Name = "txtCourseName";
-            this.txtCourseName.Size = new System.Drawing.Size(234, 50);
-            this.txtCourseName.TabIndex = 13;
-            this.txtCourseName.Text = "";
             this.txtCourseName.TrailingIcon = null;
             // 
             // btnCourseUPDATE
             // 
-            this.btnCourseUPDATE.AutoSize = false;
-            this.btnCourseUPDATE.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnCourseUPDATE, "btnCourseUPDATE");
             this.btnCourseUPDATE.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnCourseUPDATE.Depth = 0;
             this.btnCourseUPDATE.DrawShadows = false;
-            this.btnCourseUPDATE.Font = new System.Drawing.Font("Microsoft YaHei UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCourseUPDATE.HighEmphasis = true;
             this.btnCourseUPDATE.Icon = null;
-            this.btnCourseUPDATE.Location = new System.Drawing.Point(277, 208);
-            this.btnCourseUPDATE.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnCourseUPDATE.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnCourseUPDATE.Name = "btnCourseUPDATE";
             this.btnCourseUPDATE.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnCourseUPDATE.Size = new System.Drawing.Size(130, 50);
-            this.btnCourseUPDATE.TabIndex = 12;
-            this.btnCourseUPDATE.Text = "UPDATE";
             this.btnCourseUPDATE.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnCourseUPDATE.UseAccentColor = false;
             this.btnCourseUPDATE.UseVisualStyleBackColor = true;
@@ -352,20 +312,14 @@
             // 
             // btnCourseDELETE
             // 
-            this.btnCourseDELETE.AutoSize = false;
-            this.btnCourseDELETE.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnCourseDELETE, "btnCourseDELETE");
             this.btnCourseDELETE.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnCourseDELETE.Depth = 0;
             this.btnCourseDELETE.HighEmphasis = true;
             this.btnCourseDELETE.Icon = null;
-            this.btnCourseDELETE.Location = new System.Drawing.Point(277, 133);
-            this.btnCourseDELETE.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnCourseDELETE.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnCourseDELETE.Name = "btnCourseDELETE";
             this.btnCourseDELETE.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnCourseDELETE.Size = new System.Drawing.Size(130, 50);
-            this.btnCourseDELETE.TabIndex = 11;
-            this.btnCourseDELETE.Text = "DELETE";
             this.btnCourseDELETE.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnCourseDELETE.UseAccentColor = false;
             this.btnCourseDELETE.UseVisualStyleBackColor = true;
@@ -373,20 +327,14 @@
             // 
             // btnCourseADD
             // 
-            this.btnCourseADD.AutoSize = false;
-            this.btnCourseADD.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnCourseADD, "btnCourseADD");
             this.btnCourseADD.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnCourseADD.Depth = 0;
             this.btnCourseADD.HighEmphasis = true;
             this.btnCourseADD.Icon = null;
-            this.btnCourseADD.Location = new System.Drawing.Point(277, 57);
-            this.btnCourseADD.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnCourseADD.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnCourseADD.Name = "btnCourseADD";
             this.btnCourseADD.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnCourseADD.Size = new System.Drawing.Size(130, 50);
-            this.btnCourseADD.TabIndex = 10;
-            this.btnCourseADD.Text = "ADD";
             this.btnCourseADD.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnCourseADD.UseAccentColor = false;
             this.btnCourseADD.UseVisualStyleBackColor = true;
@@ -395,116 +343,116 @@
             // dgvCourse
             // 
             this.dgvCourse.BackgroundColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle31.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle31.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle31.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle31.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle31.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle31.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle31.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCourse.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle31;
             this.dgvCourse.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvCourse.Location = new System.Drawing.Point(3, 271);
+            dataGridViewCellStyle32.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle32.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle32.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle32.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle32.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle32.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle32.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvCourse.DefaultCellStyle = dataGridViewCellStyle32;
+            resources.ApplyResources(this.dgvCourse, "dgvCourse");
             this.dgvCourse.Name = "dgvCourse";
-            this.dgvCourse.RowHeadersWidth = 51;
+            dataGridViewCellStyle33.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle33.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle33.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle33.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle33.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle33.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle33.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCourse.RowHeadersDefaultCellStyle = dataGridViewCellStyle33;
             this.dgvCourse.RowTemplate.Height = 24;
-            this.dgvCourse.Size = new System.Drawing.Size(700, 153);
-            this.dgvCourse.TabIndex = 9;
+            this.dgvCourse.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvCourse_CellContentClick);
             // 
             // txtCourseCode
             // 
             this.txtCourseCode.AnimateReadOnly = false;
             this.txtCourseCode.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtCourseCode.Depth = 0;
-            this.txtCourseCode.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtCourseCode.Hint = "Course Code";
+            resources.ApplyResources(this.txtCourseCode, "txtCourseCode");
             this.txtCourseCode.LeadingIcon = null;
-            this.txtCourseCode.Location = new System.Drawing.Point(6, 57);
-            this.txtCourseCode.MaxLength = 50;
             this.txtCourseCode.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtCourseCode.Multiline = false;
             this.txtCourseCode.Name = "txtCourseCode";
-            this.txtCourseCode.Size = new System.Drawing.Size(234, 50);
-            this.txtCourseCode.TabIndex = 8;
-            this.txtCourseCode.Text = "";
             this.txtCourseCode.TrailingIcon = null;
             // 
             // tabReg
             // 
+            this.tabReg.Controls.Add(this.dtpRegDate);
+            this.tabReg.Controls.Add(this.cmbCourse);
+            this.tabReg.Controls.Add(this.cmbStu);
             this.tabReg.Controls.Add(this.materialLabel3);
-            this.tabReg.Controls.Add(this.txtRegDate);
-            this.tabReg.Controls.Add(this.txtCourseID);
             this.tabReg.Controls.Add(this.btnRegUPDATE);
             this.tabReg.Controls.Add(this.btnRegDELETE);
             this.tabReg.Controls.Add(this.btnRegADD);
             this.tabReg.Controls.Add(this.dgvReg);
-            this.tabReg.Controls.Add(this.txtStuID);
-            this.tabReg.ImageKey = "icons8-calendar-48.png";
-            this.tabReg.Location = new System.Drawing.Point(4, 25);
+            resources.ApplyResources(this.tabReg, "tabReg");
             this.tabReg.Name = "tabReg";
-            this.tabReg.Size = new System.Drawing.Size(781, 420);
-            this.tabReg.TabIndex = 3;
-            this.tabReg.Text = "Registerations";
             this.tabReg.UseVisualStyleBackColor = true;
+            // 
+            // dtpRegDate
+            // 
+            resources.ApplyResources(this.dtpRegDate, "dtpRegDate");
+            this.dtpRegDate.Name = "dtpRegDate";
+            // 
+            // cmbCourse
+            // 
+            this.cmbCourse.AutoResize = false;
+            this.cmbCourse.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.cmbCourse.Depth = 0;
+            this.cmbCourse.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawVariable;
+            this.cmbCourse.DropDownHeight = 174;
+            this.cmbCourse.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbCourse.DropDownWidth = 121;
+            resources.ApplyResources(this.cmbCourse, "cmbCourse");
+            this.cmbCourse.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.cmbCourse.FormattingEnabled = true;
+            this.cmbCourse.MouseState = MaterialSkin.MouseState.OUT;
+            this.cmbCourse.Name = "cmbCourse";
+            this.cmbCourse.StartIndex = 0;
+            // 
+            // cmbStu
+            // 
+            this.cmbStu.AutoResize = false;
+            this.cmbStu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.cmbStu.Depth = 0;
+            this.cmbStu.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawVariable;
+            this.cmbStu.DropDownHeight = 174;
+            this.cmbStu.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbStu.DropDownWidth = 121;
+            resources.ApplyResources(this.cmbStu, "cmbStu");
+            this.cmbStu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.cmbStu.FormattingEnabled = true;
+            this.cmbStu.MouseState = MaterialSkin.MouseState.OUT;
+            this.cmbStu.Name = "cmbStu";
+            this.cmbStu.StartIndex = 0;
             // 
             // materialLabel3
             // 
-            this.materialLabel3.AutoSize = true;
+            resources.ApplyResources(this.materialLabel3, "materialLabel3");
             this.materialLabel3.Depth = 0;
-            this.materialLabel3.Font = new System.Drawing.Font("Roboto", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.materialLabel3.Location = new System.Drawing.Point(6, 21);
             this.materialLabel3.MouseState = MaterialSkin.MouseState.HOVER;
             this.materialLabel3.Name = "materialLabel3";
-            this.materialLabel3.Size = new System.Drawing.Size(200, 19);
-            this.materialLabel3.TabIndex = 23;
-            this.materialLabel3.Text = "Registerations Management";
-            // 
-            // txtRegDate
-            // 
-            this.txtRegDate.AnimateReadOnly = false;
-            this.txtRegDate.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtRegDate.Depth = 0;
-            this.txtRegDate.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtRegDate.Hint = "Registeration Date";
-            this.txtRegDate.LeadingIcon = null;
-            this.txtRegDate.Location = new System.Drawing.Point(6, 208);
-            this.txtRegDate.MaxLength = 50;
-            this.txtRegDate.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtRegDate.Multiline = false;
-            this.txtRegDate.Name = "txtRegDate";
-            this.txtRegDate.Size = new System.Drawing.Size(234, 50);
-            this.txtRegDate.TabIndex = 22;
-            this.txtRegDate.Text = "";
-            this.txtRegDate.TrailingIcon = null;
-            // 
-            // txtCourseID
-            // 
-            this.txtCourseID.AnimateReadOnly = false;
-            this.txtCourseID.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtCourseID.Depth = 0;
-            this.txtCourseID.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtCourseID.Hint = "Course ID";
-            this.txtCourseID.LeadingIcon = null;
-            this.txtCourseID.Location = new System.Drawing.Point(6, 133);
-            this.txtCourseID.MaxLength = 50;
-            this.txtCourseID.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtCourseID.Multiline = false;
-            this.txtCourseID.Name = "txtCourseID";
-            this.txtCourseID.Size = new System.Drawing.Size(234, 50);
-            this.txtCourseID.TabIndex = 21;
-            this.txtCourseID.Text = "";
-            this.txtCourseID.TrailingIcon = null;
             // 
             // btnRegUPDATE
             // 
-            this.btnRegUPDATE.AutoSize = false;
-            this.btnRegUPDATE.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnRegUPDATE, "btnRegUPDATE");
             this.btnRegUPDATE.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnRegUPDATE.Depth = 0;
             this.btnRegUPDATE.DrawShadows = false;
-            this.btnRegUPDATE.Font = new System.Drawing.Font("Microsoft YaHei UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegUPDATE.HighEmphasis = true;
             this.btnRegUPDATE.Icon = null;
-            this.btnRegUPDATE.Location = new System.Drawing.Point(277, 208);
-            this.btnRegUPDATE.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnRegUPDATE.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnRegUPDATE.Name = "btnRegUPDATE";
             this.btnRegUPDATE.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnRegUPDATE.Size = new System.Drawing.Size(130, 50);
-            this.btnRegUPDATE.TabIndex = 20;
-            this.btnRegUPDATE.Text = "UPDATE";
             this.btnRegUPDATE.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnRegUPDATE.UseAccentColor = false;
             this.btnRegUPDATE.UseVisualStyleBackColor = true;
@@ -512,20 +460,14 @@
             // 
             // btnRegDELETE
             // 
-            this.btnRegDELETE.AutoSize = false;
-            this.btnRegDELETE.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnRegDELETE, "btnRegDELETE");
             this.btnRegDELETE.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnRegDELETE.Depth = 0;
             this.btnRegDELETE.HighEmphasis = true;
             this.btnRegDELETE.Icon = null;
-            this.btnRegDELETE.Location = new System.Drawing.Point(277, 133);
-            this.btnRegDELETE.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnRegDELETE.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnRegDELETE.Name = "btnRegDELETE";
             this.btnRegDELETE.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnRegDELETE.Size = new System.Drawing.Size(130, 50);
-            this.btnRegDELETE.TabIndex = 19;
-            this.btnRegDELETE.Text = "DELETE";
             this.btnRegDELETE.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnRegDELETE.UseAccentColor = false;
             this.btnRegDELETE.UseVisualStyleBackColor = true;
@@ -533,20 +475,14 @@
             // 
             // btnRegADD
             // 
-            this.btnRegADD.AutoSize = false;
-            this.btnRegADD.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            resources.ApplyResources(this.btnRegADD, "btnRegADD");
             this.btnRegADD.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
             this.btnRegADD.Depth = 0;
             this.btnRegADD.HighEmphasis = true;
             this.btnRegADD.Icon = null;
-            this.btnRegADD.Location = new System.Drawing.Point(277, 57);
-            this.btnRegADD.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnRegADD.MouseState = MaterialSkin.MouseState.HOVER;
             this.btnRegADD.Name = "btnRegADD";
             this.btnRegADD.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnRegADD.Size = new System.Drawing.Size(130, 50);
-            this.btnRegADD.TabIndex = 18;
-            this.btnRegADD.Text = "ADD";
             this.btnRegADD.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
             this.btnRegADD.UseAccentColor = false;
             this.btnRegADD.UseVisualStyleBackColor = true;
@@ -555,41 +491,73 @@
             // dgvReg
             // 
             this.dgvReg.BackgroundColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle34.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle34.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle34.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle34.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle34.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle34.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle34.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvReg.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle34;
             this.dgvReg.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvReg.Location = new System.Drawing.Point(3, 271);
+            dataGridViewCellStyle35.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle35.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle35.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle35.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle35.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle35.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle35.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvReg.DefaultCellStyle = dataGridViewCellStyle35;
+            resources.ApplyResources(this.dgvReg, "dgvReg");
             this.dgvReg.Name = "dgvReg";
-            this.dgvReg.RowHeadersWidth = 51;
+            dataGridViewCellStyle36.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle36.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle36.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle36.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle36.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle36.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle36.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvReg.RowHeadersDefaultCellStyle = dataGridViewCellStyle36;
             this.dgvReg.RowTemplate.Height = 24;
-            this.dgvReg.Size = new System.Drawing.Size(700, 153);
-            this.dgvReg.TabIndex = 17;
-            // 
-            // txtStuID
-            // 
-            this.txtStuID.AnimateReadOnly = false;
-            this.txtStuID.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtStuID.Depth = 0;
-            this.txtStuID.Font = new System.Drawing.Font("Roboto", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.txtStuID.Hint = "Student ID";
-            this.txtStuID.LeadingIcon = null;
-            this.txtStuID.Location = new System.Drawing.Point(6, 57);
-            this.txtStuID.MaxLength = 50;
-            this.txtStuID.MouseState = MaterialSkin.MouseState.OUT;
-            this.txtStuID.Multiline = false;
-            this.txtStuID.Name = "txtStuID";
-            this.txtStuID.Size = new System.Drawing.Size(234, 50);
-            this.txtStuID.TabIndex = 16;
-            this.txtStuID.Text = "";
-            this.txtStuID.TrailingIcon = null;
+            this.dgvReg.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvReg_CellContentClick);
             // 
             // Settings
             // 
-            this.Settings.ImageKey = "icons8-settings-48.png";
-            this.Settings.Location = new System.Drawing.Point(4, 25);
+            this.Settings.Controls.Add(this.btnTurkish);
+            this.Settings.Controls.Add(this.btnEnglish);
+            resources.ApplyResources(this.Settings, "Settings");
             this.Settings.Name = "Settings";
-            this.Settings.Size = new System.Drawing.Size(781, 420);
-            this.Settings.TabIndex = 4;
-            this.Settings.Text = "Settings";
             this.Settings.UseVisualStyleBackColor = true;
+            // 
+            // btnTurkish
+            // 
+            resources.ApplyResources(this.btnTurkish, "btnTurkish");
+            this.btnTurkish.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnTurkish.Depth = 0;
+            this.btnTurkish.HighEmphasis = true;
+            this.btnTurkish.Icon = null;
+            this.btnTurkish.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnTurkish.Name = "btnTurkish";
+            this.btnTurkish.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnTurkish.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnTurkish.UseAccentColor = false;
+            this.btnTurkish.UseVisualStyleBackColor = true;
+            this.btnTurkish.Click += new System.EventHandler(this.btnTurkish_Click);
+            // 
+            // btnEnglish
+            // 
+            resources.ApplyResources(this.btnEnglish, "btnEnglish");
+            this.btnEnglish.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnEnglish.Depth = 0;
+            this.btnEnglish.HighEmphasis = true;
+            this.btnEnglish.Icon = null;
+            this.btnEnglish.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnEnglish.Name = "btnEnglish";
+            this.btnEnglish.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnEnglish.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnEnglish.UseAccentColor = false;
+            this.btnEnglish.UseVisualStyleBackColor = true;
+            this.btnEnglish.Click += new System.EventHandler(this.btnEnglish_Click);
             // 
             // imageSIS
             // 
@@ -613,17 +581,162 @@
             this.ımageList1.Images.SetKeyName(4, "icons8-search-48.png");
             this.ımageList1.Images.SetKeyName(5, "icons8-settings-48.png");
             // 
+            // tabPrint
+            // 
+            this.tabPrint.Controls.Add(this.btnWordCourse);
+            this.tabPrint.Controls.Add(this.btnPDFCourse);
+            this.tabPrint.Controls.Add(this.btnExcelCourse);
+            this.tabPrint.Controls.Add(this.btnPrintCourse);
+            this.tabPrint.Controls.Add(this.btnWordStu);
+            this.tabPrint.Controls.Add(this.btnPDFStu);
+            this.tabPrint.Controls.Add(this.btnExcelStu);
+            this.tabPrint.Controls.Add(this.btnPrintStu);
+            this.tabPrint.Controls.Add(this.lstCourses);
+            this.tabPrint.Controls.Add(this.lstStu);
+            resources.ApplyResources(this.tabPrint, "tabPrint");
+            this.tabPrint.Name = "tabPrint";
+            this.tabPrint.UseVisualStyleBackColor = true;
+            // 
+            // lstStu
+            // 
+            this.lstStu.FormattingEnabled = true;
+            resources.ApplyResources(this.lstStu, "lstStu");
+            this.lstStu.Name = "lstStu";
+            this.lstStu.SelectedIndexChanged += new System.EventHandler(this.lstStu_SelectedIndexChanged);
+            // 
+            // lstCourses
+            // 
+            this.lstCourses.FormattingEnabled = true;
+            resources.ApplyResources(this.lstCourses, "lstCourses");
+            this.lstCourses.Name = "lstCourses";
+            // 
+            // btnPrintStu
+            // 
+            resources.ApplyResources(this.btnPrintStu, "btnPrintStu");
+            this.btnPrintStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPrintStu.Depth = 0;
+            this.btnPrintStu.HighEmphasis = true;
+            this.btnPrintStu.Icon = null;
+            this.btnPrintStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPrintStu.Name = "btnPrintStu";
+            this.btnPrintStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPrintStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPrintStu.UseAccentColor = false;
+            this.btnPrintStu.UseVisualStyleBackColor = true;
+            this.btnPrintStu.Click += new System.EventHandler(this.btnPrint_Click);
+            // 
+            // btnExcelStu
+            // 
+            resources.ApplyResources(this.btnExcelStu, "btnExcelStu");
+            this.btnExcelStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnExcelStu.Depth = 0;
+            this.btnExcelStu.HighEmphasis = true;
+            this.btnExcelStu.Icon = null;
+            this.btnExcelStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnExcelStu.Name = "btnExcelStu";
+            this.btnExcelStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnExcelStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnExcelStu.UseAccentColor = false;
+            this.btnExcelStu.UseVisualStyleBackColor = true;
+            // 
+            // btnPDFStu
+            // 
+            resources.ApplyResources(this.btnPDFStu, "btnPDFStu");
+            this.btnPDFStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPDFStu.Depth = 0;
+            this.btnPDFStu.HighEmphasis = true;
+            this.btnPDFStu.Icon = null;
+            this.btnPDFStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPDFStu.Name = "btnPDFStu";
+            this.btnPDFStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPDFStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPDFStu.UseAccentColor = false;
+            this.btnPDFStu.UseVisualStyleBackColor = true;
+            // 
+            // btnWordStu
+            // 
+            resources.ApplyResources(this.btnWordStu, "btnWordStu");
+            this.btnWordStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnWordStu.Depth = 0;
+            this.btnWordStu.HighEmphasis = true;
+            this.btnWordStu.Icon = null;
+            this.btnWordStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnWordStu.Name = "btnWordStu";
+            this.btnWordStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnWordStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnWordStu.UseAccentColor = false;
+            this.btnWordStu.UseVisualStyleBackColor = true;
+            // 
+            // btnWordCourse
+            // 
+            resources.ApplyResources(this.btnWordCourse, "btnWordCourse");
+            this.btnWordCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnWordCourse.Depth = 0;
+            this.btnWordCourse.HighEmphasis = true;
+            this.btnWordCourse.Icon = null;
+            this.btnWordCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnWordCourse.Name = "btnWordCourse";
+            this.btnWordCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnWordCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnWordCourse.UseAccentColor = false;
+            this.btnWordCourse.UseVisualStyleBackColor = true;
+            // 
+            // btnPDFCourse
+            // 
+            resources.ApplyResources(this.btnPDFCourse, "btnPDFCourse");
+            this.btnPDFCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPDFCourse.Depth = 0;
+            this.btnPDFCourse.HighEmphasis = true;
+            this.btnPDFCourse.Icon = null;
+            this.btnPDFCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPDFCourse.Name = "btnPDFCourse";
+            this.btnPDFCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPDFCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPDFCourse.UseAccentColor = false;
+            this.btnPDFCourse.UseVisualStyleBackColor = true;
+            // 
+            // btnExcelCourse
+            // 
+            resources.ApplyResources(this.btnExcelCourse, "btnExcelCourse");
+            this.btnExcelCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnExcelCourse.Depth = 0;
+            this.btnExcelCourse.HighEmphasis = true;
+            this.btnExcelCourse.Icon = null;
+            this.btnExcelCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnExcelCourse.Name = "btnExcelCourse";
+            this.btnExcelCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnExcelCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnExcelCourse.UseAccentColor = false;
+            this.btnExcelCourse.UseVisualStyleBackColor = true;
+            // 
+            // btnPrintCourse
+            // 
+            resources.ApplyResources(this.btnPrintCourse, "btnPrintCourse");
+            this.btnPrintCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPrintCourse.Depth = 0;
+            this.btnPrintCourse.HighEmphasis = true;
+            this.btnPrintCourse.Icon = null;
+            this.btnPrintCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPrintCourse.Name = "btnPrintCourse";
+            this.btnPrintCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPrintCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPrintCourse.UseAccentColor = false;
+            this.btnPrintCourse.UseVisualStyleBackColor = true;
+            this.btnPrintCourse.Click += new System.EventHandler(this.btnPrintCourse_Click);
+            // 
+            // printDialog1
+            // 
+            this.printDialog1.UseEXDialog = true;
+            // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(795, 516);
             this.Controls.Add(this.materialTabControl1);
             this.DrawerIsOpen = true;
             this.DrawerShowIconsWhenHidden = true;
             this.DrawerTabControl = this.materialTabControl1;
             this.Name = "Form1";
-            this.Text = "SIS | Student Information System";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.materialTabControl1.ResumeLayout(false);
             this.tabStu.ResumeLayout(false);
@@ -635,6 +748,9 @@
             this.tabReg.ResumeLayout(false);
             this.tabReg.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvReg)).EndInit();
+            this.Settings.ResumeLayout(false);
+            this.Settings.PerformLayout();
+            this.tabPrint.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -666,13 +782,27 @@
         private System.Windows.Forms.DataGridView dgvCourse;
         private MaterialSkin.Controls.MaterialTextBox txtCourseCode;
         private MaterialSkin.Controls.MaterialLabel materialLabel3;
-        private MaterialSkin.Controls.MaterialTextBox txtRegDate;
-        private MaterialSkin.Controls.MaterialTextBox txtCourseID;
         private MaterialSkin.Controls.MaterialButton btnRegUPDATE;
         private MaterialSkin.Controls.MaterialButton btnRegDELETE;
         private MaterialSkin.Controls.MaterialButton btnRegADD;
         private System.Windows.Forms.DataGridView dgvReg;
-        private MaterialSkin.Controls.MaterialTextBox txtStuID;
+        private MaterialSkin.Controls.MaterialComboBox cmbCourse;
+        private MaterialSkin.Controls.MaterialComboBox cmbStu;
+        private System.Windows.Forms.DateTimePicker dtpRegDate;
+        private MaterialSkin.Controls.MaterialButton btnTurkish;
+        private MaterialSkin.Controls.MaterialButton btnEnglish;
+        private System.Windows.Forms.TabPage tabPrint;
+        private System.Windows.Forms.ListBox lstStu;
+        private System.Windows.Forms.ListBox lstCourses;
+        private MaterialSkin.Controls.MaterialButton btnPrintStu;
+        private MaterialSkin.Controls.MaterialButton btnWordStu;
+        private MaterialSkin.Controls.MaterialButton btnPDFStu;
+        private MaterialSkin.Controls.MaterialButton btnExcelStu;
+        private MaterialSkin.Controls.MaterialButton btnWordCourse;
+        private MaterialSkin.Controls.MaterialButton btnPDFCourse;
+        private MaterialSkin.Controls.MaterialButton btnExcelCourse;
+        private MaterialSkin.Controls.MaterialButton btnPrintCourse;
+        private System.Windows.Forms.PrintDialog printDialog1;
     }
 }
 
