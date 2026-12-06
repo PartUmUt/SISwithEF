@@ -30,15 +30,15 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle28 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle29 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle30 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle31 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle32 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle33 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle34 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle35 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle36 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
             this.materialTabControl1 = new MaterialSkin.Controls.MaterialTabControl();
             this.tabMainPage = new System.Windows.Forms.TabPage();
             this.tabStu = new System.Windows.Forms.TabPage();
@@ -68,23 +68,25 @@
             this.btnRegDELETE = new MaterialSkin.Controls.MaterialButton();
             this.btnRegADD = new MaterialSkin.Controls.MaterialButton();
             this.dgvReg = new System.Windows.Forms.DataGridView();
+            this.tabPrint = new System.Windows.Forms.TabPage();
+            this.btnWordCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnPDFCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnExcelCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnPrintCourse = new MaterialSkin.Controls.MaterialButton();
+            this.btnWordStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnPDFStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnExcelStu = new MaterialSkin.Controls.MaterialButton();
+            this.btnPrintStu = new MaterialSkin.Controls.MaterialButton();
+            this.lstCourses = new System.Windows.Forms.ListBox();
+            this.lstStu = new System.Windows.Forms.ListBox();
             this.Settings = new System.Windows.Forms.TabPage();
             this.btnTurkish = new MaterialSkin.Controls.MaterialButton();
             this.btnEnglish = new MaterialSkin.Controls.MaterialButton();
             this.imageSIS = new System.Windows.Forms.ImageList(this.components);
             this.ımageList1 = new System.Windows.Forms.ImageList(this.components);
-            this.tabPrint = new System.Windows.Forms.TabPage();
-            this.lstStu = new System.Windows.Forms.ListBox();
-            this.lstCourses = new System.Windows.Forms.ListBox();
-            this.btnPrintStu = new MaterialSkin.Controls.MaterialButton();
-            this.btnExcelStu = new MaterialSkin.Controls.MaterialButton();
-            this.btnPDFStu = new MaterialSkin.Controls.MaterialButton();
-            this.btnWordStu = new MaterialSkin.Controls.MaterialButton();
-            this.btnWordCourse = new MaterialSkin.Controls.MaterialButton();
-            this.btnPDFCourse = new MaterialSkin.Controls.MaterialButton();
-            this.btnExcelCourse = new MaterialSkin.Controls.MaterialButton();
-            this.btnPrintCourse = new MaterialSkin.Controls.MaterialButton();
             this.printDialog1 = new System.Windows.Forms.PrintDialog();
+            this.docStu = new System.Drawing.Printing.PrintDocument();
+            this.docCourse = new System.Drawing.Printing.PrintDocument();
             this.materialTabControl1.SuspendLayout();
             this.tabStu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStu)).BeginInit();
@@ -92,8 +94,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvCourse)).BeginInit();
             this.tabReg.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvReg)).BeginInit();
-            this.Settings.SuspendLayout();
             this.tabPrint.SuspendLayout();
+            this.Settings.SuspendLayout();
             this.SuspendLayout();
             // 
             // materialTabControl1
@@ -210,33 +212,33 @@
             // dgvStu
             // 
             this.dgvStu.BackgroundColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle28.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle28.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle28.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle28.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle28.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle28.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle28.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvStu.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle28;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvStu.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvStu.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle29.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle29.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle29.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle29.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle29.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle29.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle29.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvStu.DefaultCellStyle = dataGridViewCellStyle29;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvStu.DefaultCellStyle = dataGridViewCellStyle2;
             resources.ApplyResources(this.dgvStu, "dgvStu");
             this.dgvStu.Name = "dgvStu";
-            dataGridViewCellStyle30.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle30.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle30.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle30.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle30.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle30.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle30.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvStu.RowHeadersDefaultCellStyle = dataGridViewCellStyle30;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvStu.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.dgvStu.RowTemplate.Height = 24;
             this.dgvStu.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvStu_CellContentClick);
             // 
@@ -343,33 +345,33 @@
             // dgvCourse
             // 
             this.dgvCourse.BackgroundColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle31.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle31.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle31.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle31.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle31.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle31.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle31.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvCourse.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle31;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCourse.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvCourse.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle32.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle32.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle32.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle32.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle32.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle32.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle32.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvCourse.DefaultCellStyle = dataGridViewCellStyle32;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvCourse.DefaultCellStyle = dataGridViewCellStyle5;
             resources.ApplyResources(this.dgvCourse, "dgvCourse");
             this.dgvCourse.Name = "dgvCourse";
-            dataGridViewCellStyle33.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle33.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle33.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle33.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle33.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle33.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle33.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvCourse.RowHeadersDefaultCellStyle = dataGridViewCellStyle33;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCourse.RowHeadersDefaultCellStyle = dataGridViewCellStyle6;
             this.dgvCourse.RowTemplate.Height = 24;
             this.dgvCourse.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvCourse_CellContentClick);
             // 
@@ -491,35 +493,184 @@
             // dgvReg
             // 
             this.dgvReg.BackgroundColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle34.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle34.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle34.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle34.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle34.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle34.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle34.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvReg.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle34;
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle7.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle7.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle7.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvReg.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
             this.dgvReg.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle35.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle35.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle35.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle35.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle35.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle35.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle35.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvReg.DefaultCellStyle = dataGridViewCellStyle35;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle8.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvReg.DefaultCellStyle = dataGridViewCellStyle8;
             resources.ApplyResources(this.dgvReg, "dgvReg");
             this.dgvReg.Name = "dgvReg";
-            dataGridViewCellStyle36.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle36.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle36.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle36.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle36.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle36.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle36.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvReg.RowHeadersDefaultCellStyle = dataGridViewCellStyle36;
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle9.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle9.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvReg.RowHeadersDefaultCellStyle = dataGridViewCellStyle9;
             this.dgvReg.RowTemplate.Height = 24;
             this.dgvReg.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvReg_CellContentClick);
+            // 
+            // tabPrint
+            // 
+            this.tabPrint.Controls.Add(this.btnWordCourse);
+            this.tabPrint.Controls.Add(this.btnPDFCourse);
+            this.tabPrint.Controls.Add(this.btnExcelCourse);
+            this.tabPrint.Controls.Add(this.btnPrintCourse);
+            this.tabPrint.Controls.Add(this.btnWordStu);
+            this.tabPrint.Controls.Add(this.btnPDFStu);
+            this.tabPrint.Controls.Add(this.btnExcelStu);
+            this.tabPrint.Controls.Add(this.btnPrintStu);
+            this.tabPrint.Controls.Add(this.lstCourses);
+            this.tabPrint.Controls.Add(this.lstStu);
+            resources.ApplyResources(this.tabPrint, "tabPrint");
+            this.tabPrint.Name = "tabPrint";
+            this.tabPrint.UseVisualStyleBackColor = true;
+            // 
+            // btnWordCourse
+            // 
+            resources.ApplyResources(this.btnWordCourse, "btnWordCourse");
+            this.btnWordCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnWordCourse.Depth = 0;
+            this.btnWordCourse.HighEmphasis = true;
+            this.btnWordCourse.Icon = null;
+            this.btnWordCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnWordCourse.Name = "btnWordCourse";
+            this.btnWordCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnWordCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnWordCourse.UseAccentColor = false;
+            this.btnWordCourse.UseVisualStyleBackColor = true;
+            this.btnWordCourse.Click += new System.EventHandler(this.btnWordCourse_Click);
+            // 
+            // btnPDFCourse
+            // 
+            resources.ApplyResources(this.btnPDFCourse, "btnPDFCourse");
+            this.btnPDFCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPDFCourse.Depth = 0;
+            this.btnPDFCourse.HighEmphasis = true;
+            this.btnPDFCourse.Icon = null;
+            this.btnPDFCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPDFCourse.Name = "btnPDFCourse";
+            this.btnPDFCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPDFCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPDFCourse.UseAccentColor = false;
+            this.btnPDFCourse.UseVisualStyleBackColor = true;
+            this.btnPDFCourse.Click += new System.EventHandler(this.btnPDFCourse_Click);
+            // 
+            // btnExcelCourse
+            // 
+            resources.ApplyResources(this.btnExcelCourse, "btnExcelCourse");
+            this.btnExcelCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnExcelCourse.Depth = 0;
+            this.btnExcelCourse.HighEmphasis = true;
+            this.btnExcelCourse.Icon = null;
+            this.btnExcelCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnExcelCourse.Name = "btnExcelCourse";
+            this.btnExcelCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnExcelCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnExcelCourse.UseAccentColor = false;
+            this.btnExcelCourse.UseVisualStyleBackColor = true;
+            this.btnExcelCourse.Click += new System.EventHandler(this.btnExcelCourse_Click);
+            // 
+            // btnPrintCourse
+            // 
+            resources.ApplyResources(this.btnPrintCourse, "btnPrintCourse");
+            this.btnPrintCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPrintCourse.Depth = 0;
+            this.btnPrintCourse.HighEmphasis = true;
+            this.btnPrintCourse.Icon = null;
+            this.btnPrintCourse.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPrintCourse.Name = "btnPrintCourse";
+            this.btnPrintCourse.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPrintCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPrintCourse.UseAccentColor = false;
+            this.btnPrintCourse.UseVisualStyleBackColor = true;
+            this.btnPrintCourse.Click += new System.EventHandler(this.btnPrintCourse_Click);
+            // 
+            // btnWordStu
+            // 
+            resources.ApplyResources(this.btnWordStu, "btnWordStu");
+            this.btnWordStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnWordStu.Depth = 0;
+            this.btnWordStu.HighEmphasis = true;
+            this.btnWordStu.Icon = null;
+            this.btnWordStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnWordStu.Name = "btnWordStu";
+            this.btnWordStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnWordStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnWordStu.UseAccentColor = false;
+            this.btnWordStu.UseVisualStyleBackColor = true;
+            this.btnWordStu.Click += new System.EventHandler(this.btnWordStu_Click);
+            // 
+            // btnPDFStu
+            // 
+            resources.ApplyResources(this.btnPDFStu, "btnPDFStu");
+            this.btnPDFStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPDFStu.Depth = 0;
+            this.btnPDFStu.HighEmphasis = true;
+            this.btnPDFStu.Icon = null;
+            this.btnPDFStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPDFStu.Name = "btnPDFStu";
+            this.btnPDFStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPDFStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPDFStu.UseAccentColor = false;
+            this.btnPDFStu.UseVisualStyleBackColor = true;
+            this.btnPDFStu.Click += new System.EventHandler(this.btnPDFStu_Click);
+            // 
+            // btnExcelStu
+            // 
+            resources.ApplyResources(this.btnExcelStu, "btnExcelStu");
+            this.btnExcelStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnExcelStu.Depth = 0;
+            this.btnExcelStu.HighEmphasis = true;
+            this.btnExcelStu.Icon = null;
+            this.btnExcelStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnExcelStu.Name = "btnExcelStu";
+            this.btnExcelStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnExcelStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnExcelStu.UseAccentColor = false;
+            this.btnExcelStu.UseVisualStyleBackColor = true;
+            this.btnExcelStu.Click += new System.EventHandler(this.btnExcelStu_Click);
+            // 
+            // btnPrintStu
+            // 
+            resources.ApplyResources(this.btnPrintStu, "btnPrintStu");
+            this.btnPrintStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
+            this.btnPrintStu.Depth = 0;
+            this.btnPrintStu.HighEmphasis = true;
+            this.btnPrintStu.Icon = null;
+            this.btnPrintStu.MouseState = MaterialSkin.MouseState.HOVER;
+            this.btnPrintStu.Name = "btnPrintStu";
+            this.btnPrintStu.NoAccentTextColor = System.Drawing.Color.Empty;
+            this.btnPrintStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
+            this.btnPrintStu.UseAccentColor = false;
+            this.btnPrintStu.UseVisualStyleBackColor = true;
+            this.btnPrintStu.Click += new System.EventHandler(this.btnPrint_Click);
+            // 
+            // lstCourses
+            // 
+            this.lstCourses.FormattingEnabled = true;
+            resources.ApplyResources(this.lstCourses, "lstCourses");
+            this.lstCourses.Name = "lstCourses";
+            // 
+            // lstStu
+            // 
+            this.lstStu.FormattingEnabled = true;
+            resources.ApplyResources(this.lstStu, "lstStu");
+            this.lstStu.Name = "lstStu";
+            this.lstStu.SelectedIndexChanged += new System.EventHandler(this.lstStu_SelectedIndexChanged);
             // 
             // Settings
             // 
@@ -581,152 +732,17 @@
             this.ımageList1.Images.SetKeyName(4, "icons8-search-48.png");
             this.ımageList1.Images.SetKeyName(5, "icons8-settings-48.png");
             // 
-            // tabPrint
-            // 
-            this.tabPrint.Controls.Add(this.btnWordCourse);
-            this.tabPrint.Controls.Add(this.btnPDFCourse);
-            this.tabPrint.Controls.Add(this.btnExcelCourse);
-            this.tabPrint.Controls.Add(this.btnPrintCourse);
-            this.tabPrint.Controls.Add(this.btnWordStu);
-            this.tabPrint.Controls.Add(this.btnPDFStu);
-            this.tabPrint.Controls.Add(this.btnExcelStu);
-            this.tabPrint.Controls.Add(this.btnPrintStu);
-            this.tabPrint.Controls.Add(this.lstCourses);
-            this.tabPrint.Controls.Add(this.lstStu);
-            resources.ApplyResources(this.tabPrint, "tabPrint");
-            this.tabPrint.Name = "tabPrint";
-            this.tabPrint.UseVisualStyleBackColor = true;
-            // 
-            // lstStu
-            // 
-            this.lstStu.FormattingEnabled = true;
-            resources.ApplyResources(this.lstStu, "lstStu");
-            this.lstStu.Name = "lstStu";
-            this.lstStu.SelectedIndexChanged += new System.EventHandler(this.lstStu_SelectedIndexChanged);
-            // 
-            // lstCourses
-            // 
-            this.lstCourses.FormattingEnabled = true;
-            resources.ApplyResources(this.lstCourses, "lstCourses");
-            this.lstCourses.Name = "lstCourses";
-            // 
-            // btnPrintStu
-            // 
-            resources.ApplyResources(this.btnPrintStu, "btnPrintStu");
-            this.btnPrintStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnPrintStu.Depth = 0;
-            this.btnPrintStu.HighEmphasis = true;
-            this.btnPrintStu.Icon = null;
-            this.btnPrintStu.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnPrintStu.Name = "btnPrintStu";
-            this.btnPrintStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnPrintStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnPrintStu.UseAccentColor = false;
-            this.btnPrintStu.UseVisualStyleBackColor = true;
-            this.btnPrintStu.Click += new System.EventHandler(this.btnPrint_Click);
-            // 
-            // btnExcelStu
-            // 
-            resources.ApplyResources(this.btnExcelStu, "btnExcelStu");
-            this.btnExcelStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnExcelStu.Depth = 0;
-            this.btnExcelStu.HighEmphasis = true;
-            this.btnExcelStu.Icon = null;
-            this.btnExcelStu.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnExcelStu.Name = "btnExcelStu";
-            this.btnExcelStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnExcelStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnExcelStu.UseAccentColor = false;
-            this.btnExcelStu.UseVisualStyleBackColor = true;
-            // 
-            // btnPDFStu
-            // 
-            resources.ApplyResources(this.btnPDFStu, "btnPDFStu");
-            this.btnPDFStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnPDFStu.Depth = 0;
-            this.btnPDFStu.HighEmphasis = true;
-            this.btnPDFStu.Icon = null;
-            this.btnPDFStu.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnPDFStu.Name = "btnPDFStu";
-            this.btnPDFStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnPDFStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnPDFStu.UseAccentColor = false;
-            this.btnPDFStu.UseVisualStyleBackColor = true;
-            // 
-            // btnWordStu
-            // 
-            resources.ApplyResources(this.btnWordStu, "btnWordStu");
-            this.btnWordStu.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnWordStu.Depth = 0;
-            this.btnWordStu.HighEmphasis = true;
-            this.btnWordStu.Icon = null;
-            this.btnWordStu.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnWordStu.Name = "btnWordStu";
-            this.btnWordStu.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnWordStu.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnWordStu.UseAccentColor = false;
-            this.btnWordStu.UseVisualStyleBackColor = true;
-            // 
-            // btnWordCourse
-            // 
-            resources.ApplyResources(this.btnWordCourse, "btnWordCourse");
-            this.btnWordCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnWordCourse.Depth = 0;
-            this.btnWordCourse.HighEmphasis = true;
-            this.btnWordCourse.Icon = null;
-            this.btnWordCourse.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnWordCourse.Name = "btnWordCourse";
-            this.btnWordCourse.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnWordCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnWordCourse.UseAccentColor = false;
-            this.btnWordCourse.UseVisualStyleBackColor = true;
-            // 
-            // btnPDFCourse
-            // 
-            resources.ApplyResources(this.btnPDFCourse, "btnPDFCourse");
-            this.btnPDFCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnPDFCourse.Depth = 0;
-            this.btnPDFCourse.HighEmphasis = true;
-            this.btnPDFCourse.Icon = null;
-            this.btnPDFCourse.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnPDFCourse.Name = "btnPDFCourse";
-            this.btnPDFCourse.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnPDFCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnPDFCourse.UseAccentColor = false;
-            this.btnPDFCourse.UseVisualStyleBackColor = true;
-            // 
-            // btnExcelCourse
-            // 
-            resources.ApplyResources(this.btnExcelCourse, "btnExcelCourse");
-            this.btnExcelCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnExcelCourse.Depth = 0;
-            this.btnExcelCourse.HighEmphasis = true;
-            this.btnExcelCourse.Icon = null;
-            this.btnExcelCourse.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnExcelCourse.Name = "btnExcelCourse";
-            this.btnExcelCourse.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnExcelCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnExcelCourse.UseAccentColor = false;
-            this.btnExcelCourse.UseVisualStyleBackColor = true;
-            // 
-            // btnPrintCourse
-            // 
-            resources.ApplyResources(this.btnPrintCourse, "btnPrintCourse");
-            this.btnPrintCourse.Density = MaterialSkin.Controls.MaterialButton.MaterialButtonDensity.Default;
-            this.btnPrintCourse.Depth = 0;
-            this.btnPrintCourse.HighEmphasis = true;
-            this.btnPrintCourse.Icon = null;
-            this.btnPrintCourse.MouseState = MaterialSkin.MouseState.HOVER;
-            this.btnPrintCourse.Name = "btnPrintCourse";
-            this.btnPrintCourse.NoAccentTextColor = System.Drawing.Color.Empty;
-            this.btnPrintCourse.Type = MaterialSkin.Controls.MaterialButton.MaterialButtonType.Contained;
-            this.btnPrintCourse.UseAccentColor = false;
-            this.btnPrintCourse.UseVisualStyleBackColor = true;
-            this.btnPrintCourse.Click += new System.EventHandler(this.btnPrintCourse_Click);
-            // 
             // printDialog1
             // 
             this.printDialog1.UseEXDialog = true;
+            // 
+            // docStu
+            // 
+            this.docStu.PrintPage += new System.Drawing.Printing.PrintPageEventHandler(this.docStu_PrintPage);
+            // 
+            // docCourse
+            // 
+            this.docCourse.PrintPage += new System.Drawing.Printing.PrintPageEventHandler(this.docCourse_PrintPage);
             // 
             // Form1
             // 
@@ -748,9 +764,9 @@
             this.tabReg.ResumeLayout(false);
             this.tabReg.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvReg)).EndInit();
+            this.tabPrint.ResumeLayout(false);
             this.Settings.ResumeLayout(false);
             this.Settings.PerformLayout();
-            this.tabPrint.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -803,6 +819,8 @@
         private MaterialSkin.Controls.MaterialButton btnExcelCourse;
         private MaterialSkin.Controls.MaterialButton btnPrintCourse;
         private System.Windows.Forms.PrintDialog printDialog1;
+        private System.Drawing.Printing.PrintDocument docStu;
+        private System.Drawing.Printing.PrintDocument docCourse;
     }
 }
 

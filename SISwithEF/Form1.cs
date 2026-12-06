@@ -5,15 +5,20 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Printing;
+using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Runtime.Remoting.Messaging;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 using System.Web.UI.Design.WebControls;
 using System.Windows.Forms;
-using System.Globalization;
-using System.Threading;
-using System.Drawing.Printing;
+using ClosedXML.Excel;
+using DocumentFormat.OpenXml;
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Wordprocessing;
 
 namespace SISwithEF
 {
@@ -456,40 +461,6 @@ namespace SISwithEF
         #endregion
         #endregion
 
-        #region // Print //
-        private void PrintList(ListBox list)
-        {
-            PrintDocument doc = new PrintDocument();
-
-            doc.PrintPage += (s, e) =>
-            {
-                float y = 50;
-
-                foreach (var item in list.Items)
-                {
-                    e.Graphics.DrawString(
-                        list.GetItemText(item),
-                        new Font("Arial", 12),
-                        Brushes.Black, 50, y);
-
-                    y += 25;
-                }
-            };
-
-            new PrintPreviewDialog { Document = doc }.ShowDialog();
-        }
-
-        private void btnPrint_Click(object sender, EventArgs e)
-        {
-            PrintList(lstStu);
-        }
-
-        private void btnPrintCourse_Click(object sender, EventArgs e)
-        {
-            PrintList(lstCourses);
-        }
-        #endregion
-
         #region // Localization //
         public void ChangeLanguage(string cultureCode)
         {
@@ -517,5 +488,153 @@ namespace SISwithEF
             ChangeLanguage("tr-TR");
         }
         #endregion
+
+        #region // Print //
+        private void docStu_PrintPage(object sender, PrintPageEventArgs e)
+        {
+            int y = 50;
+
+            foreach (var item in lstStu.Items)
+            {
+                e.Graphics.DrawString(
+                    lstStu.GetItemText(item),
+                    new Font("Arial", 12),
+                    Brushes.Black, 50, y);
+
+                y += 25;
+            }
+        }
+
+        private void docCourse_PrintPage(object sender, PrintPageEventArgs e)
+        {
+            int y = 50;
+
+            foreach (var item in lstCourses.Items)
+            {
+                e.Graphics.DrawString(
+                    lstCourses.GetItemText(item),
+                    new Font("Arial", 12),
+                    Brushes.Black, 50, y);
+
+                y += 25;
+            }
+        }
+
+        private void btnPDFStu_Click(object sender, EventArgs e)
+        {
+            docStu.Print();
+        }
+
+        private void btnPDFCourse_Click(object sender, EventArgs e)
+        {
+            docCourse.Print();
+        }
+
+        private void btnPrint_Click(object sender, EventArgs e)
+        {
+            printDialog1.Document = docStu;
+
+            if (printDialog1.ShowDialog() == DialogResult.OK)
+            {
+                docStu.Print();
+            }
+        }
+
+        private void btnPrintCourse_Click(object sender, EventArgs e)
+        {
+            printDialog1.Document = docCourse;
+
+            if (printDialog1.ShowDialog() == DialogResult.OK)
+            {
+                docCourse.Print();
+            }
+        }
+        #endregion
+
+        private void btnExcelStu_Click(object sender, EventArgs e)
+        {
+            using (var wb = new XLWorkbook())
+            {
+                var ws = wb.Worksheets.Add("Students");
+
+                ws.Cell(1, 1).Value = "Students";
+
+                int row = 2;
+
+                foreach (var item in lstStu.Items)
+                {
+                    ws.Cell(row++, 1).Value = lstStu.GetItemText(item);
+                }
+
+                wb.SaveAs("Students.xlsx");
+            }
+        }
+
+        private void btnExcelCourse_Click(object sender, EventArgs e)
+        {
+            using (var wb = new XLWorkbook())
+            {
+                var ws = wb.Worksheets.Add("Courses");
+
+                ws.Cell(1, 1).Value = "Courses";
+
+                int row = 2;
+
+                foreach (var item in lstCourses.Items)
+                {
+                    ws.Cell(row++, 1).Value = lstCourses.GetItemText(item);
+                }
+
+                wb.SaveAs("Courses.xlsx");
+            }
+        }
+
+        private void btnWordStu_Click(object sender, EventArgs e)
+        {
+            using (WordprocessingDocument doc =
+            WordprocessingDocument.Create("Students.docx",
+            WordprocessingDocumentType.Document))
+            {
+                MainDocumentPart main = doc.AddMainDocumentPart();
+                main.Document = new Document();
+                Body body = new Body();
+
+                body.Append(new Paragraph(new Run(
+                    new Text("Student List"))));
+
+                foreach (var item in lstStu.Items)
+                {
+                    body.Append(new Paragraph(new Run(
+                        new Text(lstStu.GetItemText(item)))));
+                }
+
+                main.Document.Append(body);
+                main.Document.Save();
+            }
+        }
+
+        private void btnWordCourse_Click(object sender, EventArgs e)
+        {
+            using (WordprocessingDocument doc =
+            WordprocessingDocument.Create("Courses.docx",
+            WordprocessingDocumentType.Document))
+            {
+                MainDocumentPart main = doc.AddMainDocumentPart();
+                main.Document = new Document();
+                Body body = new Body();
+
+                body.Append(new Paragraph(new Run(
+                    new Text("Course List"))));
+
+                foreach (var item in lstCourses.Items)
+                {
+                    body.Append(new Paragraph(new Run(
+                        new Text(lstCourses.GetItemText(item)))));
+                }
+
+                main.Document.Append(body);
+                main.Document.Save();
+            }
+        }
     }
 }

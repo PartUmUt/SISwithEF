@@ -150,876 +150,6 @@
   <data name="&gt;&gt;tabMainPage.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="&gt;&gt;materialLabel1.Name" xml:space="preserve">
-    <value>materialLabel1</value>
-  </data>
-  <data name="&gt;&gt;materialLabel1.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialLabel, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;materialLabel1.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;materialLabel1.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;txtStuEmail.Name" xml:space="preserve">
-    <value>txtStuEmail</value>
-  </data>
-  <data name="&gt;&gt;txtStuEmail.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTextBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;txtStuEmail.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;txtStuEmail.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;txtStuSurname.Name" xml:space="preserve">
-    <value>txtStuSurname</value>
-  </data>
-  <data name="&gt;&gt;txtStuSurname.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTextBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;txtStuSurname.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;txtStuSurname.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;btnUpdateStu.Name" xml:space="preserve">
-    <value>btnUpdateStu</value>
-  </data>
-  <data name="&gt;&gt;btnUpdateStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnUpdateStu.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;btnUpdateStu.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;btnDeleteStu.Name" xml:space="preserve">
-    <value>btnDeleteStu</value>
-  </data>
-  <data name="&gt;&gt;btnDeleteStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnDeleteStu.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;btnDeleteStu.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;btnAddStu.Name" xml:space="preserve">
-    <value>btnAddStu</value>
-  </data>
-  <data name="&gt;&gt;btnAddStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnAddStu.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;btnAddStu.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;dgvStu.Name" xml:space="preserve">
-    <value>dgvStu</value>
-  </data>
-  <data name="&gt;&gt;dgvStu.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;dgvStu.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;dgvStu.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;txtStuName.Name" xml:space="preserve">
-    <value>txtStuName</value>
-  </data>
-  <data name="&gt;&gt;txtStuName.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTextBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;txtStuName.Parent" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;txtStuName.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="tabStu.ImageKey" xml:space="preserve">
-    <value>icons8-people-48.png</value>
-  </data>
-  <data name="tabStu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 25</value>
-  </data>
-  <data name="tabStu.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabStu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>781, 420</value>
-  </data>
-  <data name="tabStu.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="tabStu.Text" xml:space="preserve">
-    <value>Students</value>
-  </data>
-  <data name="&gt;&gt;tabStu.Name" xml:space="preserve">
-    <value>tabStu</value>
-  </data>
-  <data name="&gt;&gt;tabStu.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabStu.Parent" xml:space="preserve">
-    <value>materialTabControl1</value>
-  </data>
-  <data name="&gt;&gt;tabStu.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;materialLabel2.Name" xml:space="preserve">
-    <value>materialLabel2</value>
-  </data>
-  <data name="&gt;&gt;materialLabel2.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialLabel, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;materialLabel2.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;materialLabel2.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCredit.Name" xml:space="preserve">
-    <value>txtCourseCredit</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCredit.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTextBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCredit.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCredit.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;txtCourseName.Name" xml:space="preserve">
-    <value>txtCourseName</value>
-  </data>
-  <data name="&gt;&gt;txtCourseName.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTextBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;txtCourseName.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;txtCourseName.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;btnCourseUPDATE.Name" xml:space="preserve">
-    <value>btnCourseUPDATE</value>
-  </data>
-  <data name="&gt;&gt;btnCourseUPDATE.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnCourseUPDATE.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;btnCourseUPDATE.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;btnCourseDELETE.Name" xml:space="preserve">
-    <value>btnCourseDELETE</value>
-  </data>
-  <data name="&gt;&gt;btnCourseDELETE.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnCourseDELETE.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;btnCourseDELETE.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;btnCourseADD.Name" xml:space="preserve">
-    <value>btnCourseADD</value>
-  </data>
-  <data name="&gt;&gt;btnCourseADD.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnCourseADD.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;btnCourseADD.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;dgvCourse.Name" xml:space="preserve">
-    <value>dgvCourse</value>
-  </data>
-  <data name="&gt;&gt;dgvCourse.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;dgvCourse.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;dgvCourse.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCode.Name" xml:space="preserve">
-    <value>txtCourseCode</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCode.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTextBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCode.Parent" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;txtCourseCode.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="tabCourse.ImageKey" xml:space="preserve">
-    <value>icons8-book-48.png</value>
-  </data>
-  <data name="tabCourse.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 25</value>
-  </data>
-  <data name="tabCourse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>781, 420</value>
-  </data>
-  <data name="tabCourse.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="tabCourse.Text" xml:space="preserve">
-    <value>Courses</value>
-  </data>
-  <data name="&gt;&gt;tabCourse.Name" xml:space="preserve">
-    <value>tabCourse</value>
-  </data>
-  <data name="&gt;&gt;tabCourse.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabCourse.Parent" xml:space="preserve">
-    <value>materialTabControl1</value>
-  </data>
-  <data name="&gt;&gt;tabCourse.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;dtpRegDate.Name" xml:space="preserve">
-    <value>dtpRegDate</value>
-  </data>
-  <data name="&gt;&gt;dtpRegDate.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DateTimePicker, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;dtpRegDate.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;dtpRegDate.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;cmbCourse.Name" xml:space="preserve">
-    <value>cmbCourse</value>
-  </data>
-  <data name="&gt;&gt;cmbCourse.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialComboBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;cmbCourse.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;cmbCourse.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;cmbStu.Name" xml:space="preserve">
-    <value>cmbStu</value>
-  </data>
-  <data name="&gt;&gt;cmbStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialComboBox, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;cmbStu.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;cmbStu.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;materialLabel3.Name" xml:space="preserve">
-    <value>materialLabel3</value>
-  </data>
-  <data name="&gt;&gt;materialLabel3.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialLabel, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;materialLabel3.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;materialLabel3.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;btnRegUPDATE.Name" xml:space="preserve">
-    <value>btnRegUPDATE</value>
-  </data>
-  <data name="&gt;&gt;btnRegUPDATE.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnRegUPDATE.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;btnRegUPDATE.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;btnRegDELETE.Name" xml:space="preserve">
-    <value>btnRegDELETE</value>
-  </data>
-  <data name="&gt;&gt;btnRegDELETE.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnRegDELETE.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;btnRegDELETE.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;btnRegADD.Name" xml:space="preserve">
-    <value>btnRegADD</value>
-  </data>
-  <data name="&gt;&gt;btnRegADD.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnRegADD.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;btnRegADD.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;dgvReg.Name" xml:space="preserve">
-    <value>dgvReg</value>
-  </data>
-  <data name="&gt;&gt;dgvReg.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;dgvReg.Parent" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;dgvReg.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="tabReg.ImageKey" xml:space="preserve">
-    <value>icons8-calendar-48.png</value>
-  </data>
-  <data name="tabReg.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 25</value>
-  </data>
-  <data name="tabReg.Size" type="System.Drawing.Size, System.Drawing">
-    <value>781, 420</value>
-  </data>
-  <data name="tabReg.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="tabReg.Text" xml:space="preserve">
-    <value>Registrations</value>
-  </data>
-  <data name="&gt;&gt;tabReg.Name" xml:space="preserve">
-    <value>tabReg</value>
-  </data>
-  <data name="&gt;&gt;tabReg.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabReg.Parent" xml:space="preserve">
-    <value>materialTabControl1</value>
-  </data>
-  <data name="&gt;&gt;tabReg.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="btnWordCourse.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnWordCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnWordCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnWordCourse.Location" type="System.Drawing.Point, System.Drawing">
-    <value>372, 55</value>
-  </data>
-  <data name="btnWordCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnWordCourse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnWordCourse.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
-  </data>
-  <data name="btnWordCourse.Text" xml:space="preserve">
-    <value>WORD</value>
-  </data>
-  <data name="&gt;&gt;btnWordCourse.Name" xml:space="preserve">
-    <value>btnWordCourse</value>
-  </data>
-  <data name="&gt;&gt;btnWordCourse.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnWordCourse.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnWordCourse.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="btnPDFCourse.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnPDFCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnPDFCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnPDFCourse.Location" type="System.Drawing.Point, System.Drawing">
-    <value>372, 6</value>
-  </data>
-  <data name="btnPDFCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnPDFCourse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnPDFCourse.TabIndex" type="System.Int32, mscorlib">
-    <value>8</value>
-  </data>
-  <data name="btnPDFCourse.Text" xml:space="preserve">
-    <value>PDF</value>
-  </data>
-  <data name="&gt;&gt;btnPDFCourse.Name" xml:space="preserve">
-    <value>btnPDFCourse</value>
-  </data>
-  <data name="&gt;&gt;btnPDFCourse.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnPDFCourse.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnPDFCourse.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="btnExcelCourse.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnExcelCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnExcelCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnExcelCourse.Location" type="System.Drawing.Point, System.Drawing">
-    <value>239, 55</value>
-  </data>
-  <data name="btnExcelCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnExcelCourse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnExcelCourse.TabIndex" type="System.Int32, mscorlib">
-    <value>7</value>
-  </data>
-  <data name="btnExcelCourse.Text" xml:space="preserve">
-    <value>EXCEL</value>
-  </data>
-  <data name="&gt;&gt;btnExcelCourse.Name" xml:space="preserve">
-    <value>btnExcelCourse</value>
-  </data>
-  <data name="&gt;&gt;btnExcelCourse.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnExcelCourse.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnExcelCourse.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="btnPrintCourse.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnPrintCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnPrintCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnPrintCourse.Location" type="System.Drawing.Point, System.Drawing">
-    <value>239, 6</value>
-  </data>
-  <data name="btnPrintCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnPrintCourse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnPrintCourse.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
-  </data>
-  <data name="btnPrintCourse.Text" xml:space="preserve">
-    <value>PRINT</value>
-  </data>
-  <data name="&gt;&gt;btnPrintCourse.Name" xml:space="preserve">
-    <value>btnPrintCourse</value>
-  </data>
-  <data name="&gt;&gt;btnPrintCourse.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnPrintCourse.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnPrintCourse.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="btnWordStu.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnWordStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnWordStu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnWordStu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>116, 55</value>
-  </data>
-  <data name="btnWordStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnWordStu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnWordStu.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
-  </data>
-  <data name="btnWordStu.Text" xml:space="preserve">
-    <value>WORD</value>
-  </data>
-  <data name="&gt;&gt;btnWordStu.Name" xml:space="preserve">
-    <value>btnWordStu</value>
-  </data>
-  <data name="&gt;&gt;btnWordStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnWordStu.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnWordStu.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="btnPDFStu.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnPDFStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnPDFStu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnPDFStu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>116, 6</value>
-  </data>
-  <data name="btnPDFStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnPDFStu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnPDFStu.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
-  </data>
-  <data name="btnPDFStu.Text" xml:space="preserve">
-    <value>PDF</value>
-  </data>
-  <data name="&gt;&gt;btnPDFStu.Name" xml:space="preserve">
-    <value>btnPDFStu</value>
-  </data>
-  <data name="&gt;&gt;btnPDFStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnPDFStu.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnPDFStu.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="btnExcelStu.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnExcelStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnExcelStu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnExcelStu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 55</value>
-  </data>
-  <data name="btnExcelStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnExcelStu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnExcelStu.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="btnExcelStu.Text" xml:space="preserve">
-    <value>EXCEL</value>
-  </data>
-  <data name="&gt;&gt;btnExcelStu.Name" xml:space="preserve">
-    <value>btnExcelStu</value>
-  </data>
-  <data name="&gt;&gt;btnExcelStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnExcelStu.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnExcelStu.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="btnPrintStu.AutoSize" type="System.Boolean, mscorlib">
-    <value>False</value>
-  </data>
-  <data name="btnPrintStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
-    <value>GrowAndShrink</value>
-  </data>
-  <data name="btnPrintStu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 6</value>
-  </data>
-  <data name="btnPrintStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 6, 4, 6</value>
-  </data>
-  <data name="btnPrintStu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>84, 37</value>
-  </data>
-  <data name="btnPrintStu.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="btnPrintStu.Text" xml:space="preserve">
-    <value>PRINT</value>
-  </data>
-  <data name="&gt;&gt;btnPrintStu.Name" xml:space="preserve">
-    <value>btnPrintStu</value>
-  </data>
-  <data name="&gt;&gt;btnPrintStu.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnPrintStu.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;btnPrintStu.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="lstCourses.ItemHeight" type="System.Int32, mscorlib">
-    <value>16</value>
-  </data>
-  <data name="lstCourses.Location" type="System.Drawing.Point, System.Drawing">
-    <value>239, 117</value>
-  </data>
-  <data name="lstCourses.Size" type="System.Drawing.Size, System.Drawing">
-    <value>217, 292</value>
-  </data>
-  <data name="lstCourses.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;lstCourses.Name" xml:space="preserve">
-    <value>lstCourses</value>
-  </data>
-  <data name="&gt;&gt;lstCourses.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lstCourses.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;lstCourses.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="lstStu.ItemHeight" type="System.Int32, mscorlib">
-    <value>16</value>
-  </data>
-  <data name="lstStu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 117</value>
-  </data>
-  <data name="lstStu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>197, 292</value>
-  </data>
-  <data name="lstStu.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;lstStu.Name" xml:space="preserve">
-    <value>lstStu</value>
-  </data>
-  <data name="&gt;&gt;lstStu.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lstStu.Parent" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;lstStu.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="tabPrint.ImageKey" xml:space="preserve">
-    <value>icons8-search-48.png</value>
-  </data>
-  <data name="tabPrint.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 25</value>
-  </data>
-  <data name="tabPrint.Size" type="System.Drawing.Size, System.Drawing">
-    <value>781, 420</value>
-  </data>
-  <data name="tabPrint.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
-  </data>
-  <data name="tabPrint.Text" xml:space="preserve">
-    <value>Print</value>
-  </data>
-  <data name="&gt;&gt;tabPrint.Name" xml:space="preserve">
-    <value>tabPrint</value>
-  </data>
-  <data name="&gt;&gt;tabPrint.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPrint.Parent" xml:space="preserve">
-    <value>materialTabControl1</value>
-  </data>
-  <data name="&gt;&gt;tabPrint.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;btnTurkish.Name" xml:space="preserve">
-    <value>btnTurkish</value>
-  </data>
-  <data name="&gt;&gt;btnTurkish.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnTurkish.Parent" xml:space="preserve">
-    <value>Settings</value>
-  </data>
-  <data name="&gt;&gt;btnTurkish.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;btnEnglish.Name" xml:space="preserve">
-    <value>btnEnglish</value>
-  </data>
-  <data name="&gt;&gt;btnEnglish.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;btnEnglish.Parent" xml:space="preserve">
-    <value>Settings</value>
-  </data>
-  <data name="&gt;&gt;btnEnglish.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="Settings.ImageKey" xml:space="preserve">
-    <value>icons8-settings-48.png</value>
-  </data>
-  <data name="Settings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 25</value>
-  </data>
-  <data name="Settings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>781, 420</value>
-  </data>
-  <data name="Settings.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
-  </data>
-  <data name="Settings.Text" xml:space="preserve">
-    <value>Settings</value>
-  </data>
-  <data name="&gt;&gt;Settings.Name" xml:space="preserve">
-    <value>Settings</value>
-  </data>
-  <data name="&gt;&gt;Settings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;Settings.Parent" xml:space="preserve">
-    <value>materialTabControl1</value>
-  </data>
-  <data name="&gt;&gt;Settings.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="materialTabControl1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <metadata name="imageSIS.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>17, 17</value>
-  </metadata>
-  <data name="imageSIS.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
-        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
-        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAABQ
-        DAAAAk1TRnQBSQFMAgEBBgEAAVQBAAFUAQABEAEAARABAAT/ASEBAAj/AUIBTQE2BwABNgMAASgDAAFA
-        AwABIAMAAQEBAAEgBgABIP8AawADGQEjAwAB/wMAAf8DAAH/yAADNgFXAwAB/yAAA0cBggMAAf8DAAH/
-        AwAB/8QAAzUBVQMAAf8DOAFcFwAB/wNaAdMHAAH/AwAB/wMAAf8DAAH/A0kBhwMMAQ8DAAH/A0sBjJwA
-        AxgB+wMAAf8DAAH/AwAB/wMeASoDNgFYAwAB/wM2AVgUAANMAZEDAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/AwAB/5QAAw8BFAMAAf8DAAH/AyUBNwMTARkDWwHQAwAB/wMAAf8DNgFY
-        GwAB/wMAAf8DAAH/AwAB/wMAAf8DRgF9AwkBDANMAesDAAH/AwAB/wMAAf8DAAH/A1YB4ZMAAf8DVgGy
-        EAADAgEDAwAB/wMeASoYAAMXAR8DAAH/AwAB/wMAAf8DCgENDAADTAHrAwAB/wMAAf8DAAH/kAADOQFe
-        AwAB/xgAA1sB0AMAAf8cAAMRARYDAAH/AwAB/xAAAwsBDgMAAf8DAAH/lAADUQHlAwAB/xgAAxMBGgMA
-        Af8cAAMQAfwDAAH/AwAB/xAAA0YBfQMAAf8DAAH/A0kBhZAAA1oBzAMAAf8YAAMlATcDAAH/GwAB/wMA
-        Af8DAAH/AwAB/wMAAf8IAAMKAQ0DAAH/AwAB/wMAAf8DAAH/AzkB8owAAw8BEwMAAf8bAAH/AxgB+xgA
-        AyMB+AMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AxQBG5MAAf8DAAH/
-        EAADVgGzAwAB/yMAAf8DAAH/A1sBzgMAAf8DAAH/AwAB/wMAAf8DAAH/Az4B7wMAAf8DAAH/mwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/AxEBFiwAA0wBkQMAAf8DAAH/AwAB/6wAAw8BEwNaAcwDUQHlAzkBXjQA
-        AykBPQMAAf8DAAH/AwAB//8A/wD/AKcAA1sBxQMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wM5AfJQAAMXAR8DAAH/AwAB/wMAAf8DVwG5DAADHgH5AwAB/wMAAf8DHgH5VwAB/z8AAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8PAAH/
-        AwAB/wMAAf8DAAH/IAADRQHtAwAB/wMAAf8DAAH/AygBPCMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/EAADUQHlAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/w8AAf8DAAH/AwAB/wMAAf8QAAMFAQYDAAH/AwAB/wMt
-        AUQDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DGAH7FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8HAAH/A0sBjAcAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMA
-        Af8DAAH/AwAB/wMAAf8PAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AzkB8gMAAf8DAAH/AwAB/wMA
-        Af8DAAH/BwAB/wMAAf8DEAH8EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8TAAH/AwAB/wMA
-        Af8DAAH/AwAB/wgAAzQBVAMAAf8DAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8HAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/BwAB/wNLAYwHAAH/AwkBDAcAAf8DAAH/EwAB/wMAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8DAAH/BwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8QAAMQ
-        Af0DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMw
-        AUwDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/EAADOgFgAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf9XAAH/
-        AwAB/wMAAf8XAAH/AwAB/wMAAf9UAANPAeQDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DIgExEAADMQFNAwAB/wMAAf8DMAFLAwYBBwMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADEAH8AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8YAAM2AVkDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        GAADNgHzAwAB/wMAAf8DOQHyAzYB8wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADKQE9AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8cAAQBAwAB/wMAAf8DAAH/AwAB/wMIAf4jAAH/AwAB/wQAAz8BbgMA
-        Af8DAAH/AwAB/wQAA0kBiAMAAf8DAAH/FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wNGAX8UAAMpAT0DEAH8AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wNPAeQrAAH/AwAB/wNT
-        Aac0AAM/AW4DMAH0AwYBB/8A/wAaAAFCAU0BPgcAAT4DAAEoAwABQAMAASADAAEBAQABAQYAAQEWAAP/
-        AQAE/wQAAv8B/AE/BAAB/wHzAfwBPwQAAf8B4wHkAQMEAAH4AQcBwAEDBAAB4AEPAcABAQQAAecBjwHB
-        AcMEAALPAeMBxwQAAs8B4wHDBAACzwHBAYEEAALPAcABAQQAAecBnwHgAQMEAAHwAR8B/AE/BAAB+AF/
-        AfwBPwQABP8EAAT/BAAI/wHgAQMC/wHBAcMC/wHvAf8B4AEDAcEBwwH8AR8B4AEDAcABAwHBAcMBwAET
-        AeABAwHEAYMBwQHDAcABEQHgAQMBwAEDAcEBgwHAAREB4AEDAcABAwHAAQMBwAERAeABAwHEAZMBwAED
-        AcABEQHgAQMBwAEDAcABAwHAAREB4AEDAcABAwHAAQMC/wLjAv8B4AEDAcABIwHgAQMBwAEDAfABDwHA
-        ASMB4AEDAcABAwH4AR8B5AEjAeABAwHgAQcB/gE/Af4BPxD/Cw==
-</value>
-  </data>
-  <data name="materialTabControl1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 64</value>
-  </data>
-  <data name="materialTabControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>789, 449</value>
-  </data>
-  <data name="materialTabControl1.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;materialTabControl1.Name" xml:space="preserve">
-    <value>materialTabControl1</value>
-  </data>
-  <data name="&gt;&gt;materialTabControl1.Type" xml:space="preserve">
-    <value>MaterialSkin.Controls.MaterialTabControl, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;materialTabControl1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;materialTabControl1.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
   <data name="materialLabel1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -1283,6 +413,36 @@
   </data>
   <data name="&gt;&gt;txtStuName.ZOrder" xml:space="preserve">
     <value>7</value>
+  </data>
+  <data name="tabStu.ImageKey" xml:space="preserve">
+    <value>icons8-people-48.png</value>
+  </data>
+  <data name="tabStu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 25</value>
+  </data>
+  <data name="tabStu.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabStu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>781, 420</value>
+  </data>
+  <data name="tabStu.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="tabStu.Text" xml:space="preserve">
+    <value>Students</value>
+  </data>
+  <data name="&gt;&gt;tabStu.Name" xml:space="preserve">
+    <value>tabStu</value>
+  </data>
+  <data name="&gt;&gt;tabStu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabStu.Parent" xml:space="preserve">
+    <value>materialTabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabStu.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="materialLabel2.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1548,6 +708,33 @@
   <data name="&gt;&gt;txtCourseCode.ZOrder" xml:space="preserve">
     <value>7</value>
   </data>
+  <data name="tabCourse.ImageKey" xml:space="preserve">
+    <value>icons8-book-48.png</value>
+  </data>
+  <data name="tabCourse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 25</value>
+  </data>
+  <data name="tabCourse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>781, 420</value>
+  </data>
+  <data name="tabCourse.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="tabCourse.Text" xml:space="preserve">
+    <value>Courses</value>
+  </data>
+  <data name="&gt;&gt;tabCourse.Name" xml:space="preserve">
+    <value>tabCourse</value>
+  </data>
+  <data name="&gt;&gt;tabCourse.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabCourse.Parent" xml:space="preserve">
+    <value>materialTabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabCourse.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
   <data name="dtpRegDate.Location" type="System.Drawing.Point, System.Drawing">
     <value>6, 216</value>
   </data>
@@ -1791,6 +978,393 @@
   <data name="&gt;&gt;dgvReg.ZOrder" xml:space="preserve">
     <value>7</value>
   </data>
+  <data name="tabReg.ImageKey" xml:space="preserve">
+    <value>icons8-calendar-48.png</value>
+  </data>
+  <data name="tabReg.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 25</value>
+  </data>
+  <data name="tabReg.Size" type="System.Drawing.Size, System.Drawing">
+    <value>781, 420</value>
+  </data>
+  <data name="tabReg.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="tabReg.Text" xml:space="preserve">
+    <value>Registrations</value>
+  </data>
+  <data name="&gt;&gt;tabReg.Name" xml:space="preserve">
+    <value>tabReg</value>
+  </data>
+  <data name="&gt;&gt;tabReg.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabReg.Parent" xml:space="preserve">
+    <value>materialTabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabReg.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="btnWordCourse.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnWordCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnWordCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnWordCourse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>372, 55</value>
+  </data>
+  <data name="btnWordCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnWordCourse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnWordCourse.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="btnWordCourse.Text" xml:space="preserve">
+    <value>WORD</value>
+  </data>
+  <data name="&gt;&gt;btnWordCourse.Name" xml:space="preserve">
+    <value>btnWordCourse</value>
+  </data>
+  <data name="&gt;&gt;btnWordCourse.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnWordCourse.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnWordCourse.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnPDFCourse.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnPDFCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnPDFCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnPDFCourse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>372, 6</value>
+  </data>
+  <data name="btnPDFCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnPDFCourse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnPDFCourse.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="btnPDFCourse.Text" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="&gt;&gt;btnPDFCourse.Name" xml:space="preserve">
+    <value>btnPDFCourse</value>
+  </data>
+  <data name="&gt;&gt;btnPDFCourse.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPDFCourse.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnPDFCourse.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnExcelCourse.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnExcelCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnExcelCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnExcelCourse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>239, 55</value>
+  </data>
+  <data name="btnExcelCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnExcelCourse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnExcelCourse.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="btnExcelCourse.Text" xml:space="preserve">
+    <value>EXCEL</value>
+  </data>
+  <data name="&gt;&gt;btnExcelCourse.Name" xml:space="preserve">
+    <value>btnExcelCourse</value>
+  </data>
+  <data name="&gt;&gt;btnExcelCourse.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnExcelCourse.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnExcelCourse.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnPrintCourse.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnPrintCourse.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnPrintCourse.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnPrintCourse.Location" type="System.Drawing.Point, System.Drawing">
+    <value>239, 6</value>
+  </data>
+  <data name="btnPrintCourse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnPrintCourse.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnPrintCourse.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnPrintCourse.Text" xml:space="preserve">
+    <value>PRINT</value>
+  </data>
+  <data name="&gt;&gt;btnPrintCourse.Name" xml:space="preserve">
+    <value>btnPrintCourse</value>
+  </data>
+  <data name="&gt;&gt;btnPrintCourse.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPrintCourse.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnPrintCourse.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="btnWordStu.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnWordStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnWordStu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnWordStu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>116, 55</value>
+  </data>
+  <data name="btnWordStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnWordStu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnWordStu.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="btnWordStu.Text" xml:space="preserve">
+    <value>WORD</value>
+  </data>
+  <data name="&gt;&gt;btnWordStu.Name" xml:space="preserve">
+    <value>btnWordStu</value>
+  </data>
+  <data name="&gt;&gt;btnWordStu.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnWordStu.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnWordStu.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="btnPDFStu.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnPDFStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnPDFStu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnPDFStu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>116, 6</value>
+  </data>
+  <data name="btnPDFStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnPDFStu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnPDFStu.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="btnPDFStu.Text" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="&gt;&gt;btnPDFStu.Name" xml:space="preserve">
+    <value>btnPDFStu</value>
+  </data>
+  <data name="&gt;&gt;btnPDFStu.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPDFStu.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnPDFStu.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="btnExcelStu.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnExcelStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnExcelStu.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnExcelStu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 55</value>
+  </data>
+  <data name="btnExcelStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnExcelStu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnExcelStu.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="btnExcelStu.Text" xml:space="preserve">
+    <value>EXCEL</value>
+  </data>
+  <data name="&gt;&gt;btnExcelStu.Name" xml:space="preserve">
+    <value>btnExcelStu</value>
+  </data>
+  <data name="&gt;&gt;btnExcelStu.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnExcelStu.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnExcelStu.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="btnPrintStu.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnPrintStu.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
+    <value>GrowAndShrink</value>
+  </data>
+  <data name="btnPrintStu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 6</value>
+  </data>
+  <data name="btnPrintStu.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 6, 4, 6</value>
+  </data>
+  <data name="btnPrintStu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 36</value>
+  </data>
+  <data name="btnPrintStu.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="btnPrintStu.Text" xml:space="preserve">
+    <value>PRINT</value>
+  </data>
+  <data name="&gt;&gt;btnPrintStu.Name" xml:space="preserve">
+    <value>btnPrintStu</value>
+  </data>
+  <data name="&gt;&gt;btnPrintStu.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialButton, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;btnPrintStu.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;btnPrintStu.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="lstCourses.ItemHeight" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="lstCourses.Location" type="System.Drawing.Point, System.Drawing">
+    <value>239, 117</value>
+  </data>
+  <data name="lstCourses.Size" type="System.Drawing.Size, System.Drawing">
+    <value>217, 292</value>
+  </data>
+  <data name="lstCourses.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lstCourses.Name" xml:space="preserve">
+    <value>lstCourses</value>
+  </data>
+  <data name="&gt;&gt;lstCourses.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstCourses.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;lstCourses.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lstStu.ItemHeight" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="lstStu.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 117</value>
+  </data>
+  <data name="lstStu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>197, 292</value>
+  </data>
+  <data name="lstStu.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lstStu.Name" xml:space="preserve">
+    <value>lstStu</value>
+  </data>
+  <data name="&gt;&gt;lstStu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lstStu.Parent" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;lstStu.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="tabPrint.ImageKey" xml:space="preserve">
+    <value>icons8-search-48.png</value>
+  </data>
+  <data name="tabPrint.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 25</value>
+  </data>
+  <data name="tabPrint.Size" type="System.Drawing.Size, System.Drawing">
+    <value>781, 420</value>
+  </data>
+  <data name="tabPrint.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="tabPrint.Text" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="&gt;&gt;tabPrint.Name" xml:space="preserve">
+    <value>tabPrint</value>
+  </data>
+  <data name="&gt;&gt;tabPrint.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabPrint.Parent" xml:space="preserve">
+    <value>materialTabControl1</value>
+  </data>
+  <data name="&gt;&gt;tabPrint.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
   <data name="btnTurkish.AutoSizeMode" type="System.Windows.Forms.AutoSizeMode, System.Windows.Forms">
     <value>GrowAndShrink</value>
   </data>
@@ -1854,37 +1428,67 @@
   <data name="&gt;&gt;btnEnglish.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <metadata name="ımageList1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>139, 17</value>
+  <data name="Settings.ImageKey" xml:space="preserve">
+    <value>icons8-settings-48.png</value>
+  </data>
+  <data name="Settings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 25</value>
+  </data>
+  <data name="Settings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>781, 420</value>
+  </data>
+  <data name="Settings.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="Settings.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="&gt;&gt;Settings.Name" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="&gt;&gt;Settings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Settings.Parent" xml:space="preserve">
+    <value>materialTabControl1</value>
+  </data>
+  <data name="&gt;&gt;Settings.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="materialTabControl1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <metadata name="imageSIS.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
   </metadata>
-  <data name="ımageList1.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+  <data name="imageSIS.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
     <value>
         AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
         LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
         ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAABQ
-        DAAAAk1TRnQBSQFMAgEBBgEAAVQBAAFUAQABEAEAARABAAT/ASEBAAj/AUIBTQE2BwABNgMAASgDAAFA
+        DAAAAk1TRnQBSQFMAgEBBgEAAWQBAAFkAQABEAEAARABAAT/ASEBAAj/AUIBTQE2BwABNgMAASgDAAFA
         AwABIAMAAQEBAAEgBgABIP8AawADGQEjAwAB/wMAAf8DAAH/yAADNgFXAwAB/yAAA0cBggMAAf8DAAH/
-        AwAB/8QAAzUBVQMAAf8DOAFcFwAB/wNaAdMHAAH/AwAB/wMAAf8DAAH/A0kBhwMMAQ8DAAH/A0sBjJwA
-        AxgB+wMAAf8DAAH/AwAB/wMeASoDNgFYAwAB/wM2AVgUAANMAZEDAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        AwAB/8QAAzUBVQMAAf8DOAFcFwAB/wNbAdMHAAH/AwAB/wMAAf8DAAH/A0kBhwMMAQ8DAAH/A0sBjJwA
+        Ax4B+wMAAf8DAAH/AwAB/wMeASoDNgFYAwAB/wM2AVgUAANMAZEDAAH/AwAB/wMAAf8DAAH/AwAB/wMA
         Af8DAAH/AwAB/wMAAf8DAAH/AwAB/5QAAw8BFAMAAf8DAAH/AyUBNwMTARkDWwHQAwAB/wMAAf8DNgFY
-        GwAB/wMAAf8DAAH/AwAB/wMAAf8DRgF9AwkBDANMAesDAAH/AwAB/wMAAf8DAAH/A1YB4ZMAAf8DVgGy
-        EAADAgEDAwAB/wMeASoYAAMXAR8DAAH/AwAB/wMAAf8DCgENDAADTAHrAwAB/wMAAf8DAAH/kAADOQFe
-        AwAB/xgAA1sB0AMAAf8cAAMRARYDAAH/AwAB/xAAAwsBDgMAAf8DAAH/lAADUQHlAwAB/xgAAxMBGgMA
-        Af8cAAMQAfwDAAH/AwAB/xAAA0YBfQMAAf8DAAH/A0kBhZAAA1oBzAMAAf8YAAMlATcDAAH/GwAB/wMA
-        Af8DAAH/AwAB/wMAAf8IAAMKAQ0DAAH/AwAB/wMAAf8DAAH/AzkB8owAAw8BEwMAAf8bAAH/AxgB+xgA
-        AyMB+AMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AxQBG5MAAf8DAAH/
-        EAADVgGzAwAB/yMAAf8DAAH/A1sBzgMAAf8DAAH/AwAB/wMAAf8DAAH/Az4B7wMAAf8DAAH/mwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/AxEBFiwAA0wBkQMAAf8DAAH/AwAB/6wAAw8BEwNaAcwDUQHlAzkBXjQA
+        GwAB/wMAAf8DAAH/AwAB/wMAAf8DRgF9AwkBDANTAesDAAH/AwAB/wMAAf8DAAH/A1wB4ZMAAf8DVgGy
+        EAADAgEDAwAB/wMeASoYAAMXAR8DAAH/AwAB/wMAAf8DCgENDAADUwHrAwAB/wMAAf8DAAH/kAADOQFe
+        AwAB/xgAA1sB0AMAAf8cAAMRARYDAAH/AwAB/xAAAwsBDgMAAf8DAAH/lAADVwHlAwAB/xgAAxMBGgMA
+        Af8cAAMUAfwDAAH/AwAB/xAAA0YBfQMAAf8DAAH/A0kBhZAAA1wBzAMAAf8YAAMlATcDAAH/GwAB/wMA
+        Af8DAAH/AwAB/wMAAf8IAAMKAQ0DAAH/AwAB/wMAAf8DAAH/A0EB8owAAw8BEwMAAf8bAAH/Ax4B+xgA
+        AyoB+AMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AxQBG5MAAf8DAAH/
+        EAADVgGzAwAB/yMAAf8DAAH/A10BzgMAAf8DAAH/AwAB/wMAAf8DAAH/A0YB7wMAAf8DAAH/mwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/AxEBFiwAA0wBkQMAAf8DAAH/AwAB/6wAAw8BEwNcAcwDVwHlAzkBXjQA
         AykBPQMAAf8DAAH/AwAB//8A/wD/AKcAA1sBxQMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wM5AfJQAAMXAR8DAAH/AwAB/wMAAf8DVwG5DAADHgH5AwAB/wMAAf8DHgH5VwAB/z8AAf8DAAH/
+        AwAB/wNBAfJQAAMXAR8DAAH/AwAB/wMAAf8DVwG5DAADIgH5AwAB/wMAAf8DIgH5VwAB/z8AAf8DAAH/
         AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8PAAH/
-        AwAB/wMAAf8DAAH/IAADRQHtAwAB/wMAAf8DAAH/AygBPCMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
-        Af8DAAH/AwAB/wMAAf8DAAH/EAADUQHlAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8DAAH/IAADTAHtAwAB/wMAAf8DAAH/AygBPCMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/EAADVwHlAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
         AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/w8AAf8DAAH/AwAB/wMAAf8QAAMFAQYDAAH/AwAB/wMt
-        AUQDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DGAH7FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        AUQDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DHgH7FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
         Af8DAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8HAAH/A0sBjAcAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMA
-        Af8DAAH/AwAB/wMAAf8PAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AzkB8gMAAf8DAAH/AwAB/wMA
-        Af8DAAH/BwAB/wMAAf8DEAH8EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8PAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/A0EB8gMAAf8DAAH/AwAB/wMA
+        Af8DAAH/BwAB/wMAAf8DFAH8EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
         Af8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8TAAH/AwAB/wMA
         Af8DAAH/AwAB/wgAAzQBVAMAAf8DAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
         AwAB/wMAAf8HAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
@@ -1894,21 +1498,105 @@
         AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/BwAB/wNLAYwHAAH/AwkBDAcAAf8DAAH/EwAB/wMAAf8DAAH/
         AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
         AwAB/wMAAf8DAAH/BwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8QAAMQ
+        AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8QAAMU
         Af0DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMw
         AUwDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
         Af8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
         Af8DAAH/EAADOgFgAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf9XAAH/
-        AwAB/wMAAf8XAAH/AwAB/wMAAf9UAANPAeQDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        AwAB/wMAAf8XAAH/AwAB/wMAAf9UAANVAeQDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
         Af8DIgExEAADMQFNAwAB/wMAAf8DMAFLAwYBBwMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADEAH8AwAB/wMAAf8DAAH/AwAB/wMA
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADFAH8AwAB/wMAAf8DAAH/AwAB/wMA
         Af8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8YAAM2AVkDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        GAADNgHzAwAB/wMAAf8DOQHyAzYB8wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/AwAB/wMA
+        GAADPQHzAwAB/wMAAf8DQQHyAz0B8wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/AwAB/wMA
         Af8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADKQE9AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wMAAf8DAAH/AwAB/wMAAf8cAAQBAwAB/wMAAf8DAAH/AwAB/wMIAf4jAAH/AwAB/wQAAz8BbgMA
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8cAAQBAwAB/wMAAf8DAAH/AwAB/wMKAf4jAAH/AwAB/wQAAz8BbgMA
         Af8DAAH/AwAB/wQAA0kBiAMAAf8DAAH/FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
-        AwAB/wNGAX8UAAMpAT0DEAH8AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wNPAeQrAAH/AwAB/wNT
-        Aac0AAM/AW4DMAH0AwYBB/8A/wAaAAFCAU0BPgcAAT4DAAEoAwABQAMAASADAAEBAQABAQYAAQEWAAP/
+        AwAB/wNGAX8UAAMpAT0DFAH8AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wNVAeQrAAH/AwAB/wNT
+        Aac0AAM/AW4DOQH0AwYBB/8A/wAaAAFCAU0BPgcAAT4DAAEoAwABQAMAASADAAEBAQABAQYAAQEWAAP/
+        AQAE/wQAAv8B/AE/BAAB/wHzAfwBPwQAAf8B4wHkAQMEAAH4AQcBwAEDBAAB4AEPAcABAQQAAecBjwHB
+        AcMEAALPAeMBxwQAAs8B4wHDBAACzwHBAYEEAALPAcABAQQAAecBnwHgAQMEAAHwAR8B/AE/BAAB+AF/
+        AfwBPwQABP8EAAT/BAAI/wHgAQMC/wHBAcMC/wHvAf8B4AEDAcEBwwH8AR8B4AEDAcABAwHBAcMBwAET
+        AeABAwHEAYMBwQHDAcABEQHgAQMBwAEDAcEBgwHAAREB4AEDAcABAwHAAQMBwAERAeABAwHEAZMBwAED
+        AcABEQHgAQMBwAEDAcABAwHAAREB4AEDAcABAwHAAQMC/wLjAv8B4AEDAcABIwHgAQMBwAEDAfABDwHA
+        ASMB4AEDAcABAwH4AR8B5AEjAeABAwHgAQcB/gE/Af4BPxD/Cw==
+</value>
+  </data>
+  <data name="materialTabControl1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 64</value>
+  </data>
+  <data name="materialTabControl1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>789, 449</value>
+  </data>
+  <data name="materialTabControl1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;materialTabControl1.Name" xml:space="preserve">
+    <value>materialTabControl1</value>
+  </data>
+  <data name="&gt;&gt;materialTabControl1.Type" xml:space="preserve">
+    <value>MaterialSkin.Controls.MaterialTabControl, MaterialSkin, Version=2.3.1.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;materialTabControl1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;materialTabControl1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="ımageList1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>139, 17</value>
+  </metadata>
+  <data name="ımageList1.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAABQ
+        DAAAAk1TRnQBSQFMAgEBBgEAAWQBAAFkAQABEAEAARABAAT/ASEBAAj/AUIBTQE2BwABNgMAASgDAAFA
+        AwABIAMAAQEBAAEgBgABIP8AawADGQEjAwAB/wMAAf8DAAH/yAADNgFXAwAB/yAAA0cBggMAAf8DAAH/
+        AwAB/8QAAzUBVQMAAf8DOAFcFwAB/wNbAdMHAAH/AwAB/wMAAf8DAAH/A0kBhwMMAQ8DAAH/A0sBjJwA
+        Ax4B+wMAAf8DAAH/AwAB/wMeASoDNgFYAwAB/wM2AVgUAANMAZEDAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/AwAB/5QAAw8BFAMAAf8DAAH/AyUBNwMTARkDWwHQAwAB/wMAAf8DNgFY
+        GwAB/wMAAf8DAAH/AwAB/wMAAf8DRgF9AwkBDANTAesDAAH/AwAB/wMAAf8DAAH/A1wB4ZMAAf8DVgGy
+        EAADAgEDAwAB/wMeASoYAAMXAR8DAAH/AwAB/wMAAf8DCgENDAADUwHrAwAB/wMAAf8DAAH/kAADOQFe
+        AwAB/xgAA1sB0AMAAf8cAAMRARYDAAH/AwAB/xAAAwsBDgMAAf8DAAH/lAADVwHlAwAB/xgAAxMBGgMA
+        Af8cAAMUAfwDAAH/AwAB/xAAA0YBfQMAAf8DAAH/A0kBhZAAA1wBzAMAAf8YAAMlATcDAAH/GwAB/wMA
+        Af8DAAH/AwAB/wMAAf8IAAMKAQ0DAAH/AwAB/wMAAf8DAAH/A0EB8owAAw8BEwMAAf8bAAH/Ax4B+xgA
+        AyoB+AMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AxQBG5MAAf8DAAH/
+        EAADVgGzAwAB/yMAAf8DAAH/A10BzgMAAf8DAAH/AwAB/wMAAf8DAAH/A0YB7wMAAf8DAAH/mwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/AxEBFiwAA0wBkQMAAf8DAAH/AwAB/6wAAw8BEwNcAcwDVwHlAzkBXjQA
+        AykBPQMAAf8DAAH/AwAB//8A/wD/AKcAA1sBxQMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wNBAfJQAAMXAR8DAAH/AwAB/wMAAf8DVwG5DAADIgH5AwAB/wMAAf8DIgH5VwAB/z8AAf8DAAH/
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8PAAH/
+        AwAB/wMAAf8DAAH/IAADTAHtAwAB/wMAAf8DAAH/AygBPCMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/EAADVwHlAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/w8AAf8DAAH/AwAB/wMAAf8QAAMFAQYDAAH/AwAB/wMt
+        AUQDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DHgH7FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8HAAH/A0sBjAcAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMA
+        Af8DAAH/AwAB/wMAAf8PAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/A0EB8gMAAf8DAAH/AwAB/wMA
+        Af8DAAH/BwAB/wMAAf8DFAH8EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8TAAH/AwAB/wMA
+        Af8DAAH/AwAB/wgAAzQBVAMAAf8DAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8HAAH/AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/BwAB/wNLAYwHAAH/AwkBDAcAAf8DAAH/EwAB/wMAAf8DAAH/
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8DAAH/BwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8TAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8QAAMU
+        Af0DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMw
+        AUwDAAH/AwAB/wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/EwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/EAADOgFgAwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf9XAAH/
+        AwAB/wMAAf8XAAH/AwAB/wMAAf9UAANVAeQDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DIgExEAADMQFNAwAB/wMAAf8DMAFLAwYBBwMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADFAH8AwAB/wMAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8YAAM2AVkDAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        GAADPQHzAwAB/wMAAf8DQQHyAz0B8wMAAf8DAAH/AwAB/wcAAf8DAAH/AwAB/xcAAf8DAAH/AwAB/wMA
+        Af8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/EAADKQE9AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8cAAQBAwAB/wMAAf8DAAH/AwAB/wMKAf4jAAH/AwAB/wQAAz8BbgMA
+        Af8DAAH/AwAB/wQAA0kBiAMAAf8DAAH/FwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/
+        AwAB/wNGAX8UAAMpAT0DFAH8AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AwAB/wNVAeQrAAH/AwAB/wNT
+        Aac0AAM/AW4DOQH0AwYBB/8A/wAaAAFCAU0BPgcAAT4DAAEoAwABQAMAASADAAEBAQABAQYAAQEWAAP/
         AQAE/wQAAv8B/AE/BAAB/wHzAfwBPwQAAf8B4wHkAQMEAAH4AQcBwAEDBAAB4AEPAcABAQQAAecBjwHB
         AcMEAALPAeMBxwQAAs8B4wHDBAACzwHBAYEEAALPAcABAQQAAecBnwHgAQMEAAHwAR8B/AE/BAAB+AF/
         AfwBPwQABP8EAAT/BAAI/wHgAQMC/wHBAcMC/wHvAf8B4AEDAcEBwwH8AR8B4AEDAcABAwHBAcMBwAET
@@ -1919,6 +1607,12 @@
   </data>
   <metadata name="printDialog1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>271, 17</value>
+  </metadata>
+  <metadata name="docStu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>415, 17</value>
+  </metadata>
+  <metadata name="docCourse.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>521, 17</value>
   </metadata>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -1949,6 +1643,18 @@
   </data>
   <data name="&gt;&gt;printDialog1.Type" xml:space="preserve">
     <value>System.Windows.Forms.PrintDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;docStu.Name" xml:space="preserve">
+    <value>docStu</value>
+  </data>
+  <data name="&gt;&gt;docStu.Type" xml:space="preserve">
+    <value>System.Drawing.Printing.PrintDocument, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="&gt;&gt;docCourse.Name" xml:space="preserve">
+    <value>docCourse</value>
+  </data>
+  <data name="&gt;&gt;docCourse.Type" xml:space="preserve">
+    <value>System.Drawing.Printing.PrintDocument, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>Form1</value>
