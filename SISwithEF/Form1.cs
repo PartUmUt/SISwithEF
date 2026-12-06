@@ -549,7 +549,6 @@ namespace SISwithEF
                 docCourse.Print();
             }
         }
-        #endregion
 
         private void btnExcelStu_Click(object sender, EventArgs e)
         {
@@ -636,5 +635,6 @@ namespace SISwithEF
                 main.Document.Save();
             }
         }
+        #endregion
     }
 }
